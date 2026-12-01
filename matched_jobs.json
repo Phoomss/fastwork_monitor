@@ -1,5 +1,103 @@
 [
   {
+    "id": "8f87c64e-647e-44a7-821c-b27a2ba04f13",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "หาคนแก้ tts ข้อความล้มเหลวบ่อย ใช้เวลานาน\n\n-หาคนแก้ครับ ใช้เวลาในการแปลงข้อความนาน ล้มเหลวเยอะมาก \n\n-tts preamwadee",
+    "title": "หาคนแก้ tts ข้อความล้มเหลวบ่อย ใช้เวลานาน",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "300",
+    "is_anonymous": false,
+    "inserted_at": "2026-11-30T21:15:24.669081Z",
+    "updated_at": "2026-11-30T21:15:26.155792Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Android17;SM-S938B;11.18.0-6005992"
+    },
+    "user_id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2026-12-30T21:15:24.652485Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": "2026-12-05",
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
+      "username": "supawit.14",
+      "display_name": "supawitma.14",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "300",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-01T00:29:37.616Z"
+  },
+  {
+    "id": "2c1d9287-92e8-49d8-b881-9a8e8cc436a3",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "ตอนนี้มีเว็บไซต์ ทำจาก wordpress ต้องการ\n1. แก้ให้สวยขึ้น \n2. เพิ่มหน้าเกี่ยวกับเรา (บริษัท)\n3. เพิ่มให้สามารถทำ seo ได้ \n4. เพิ่มให้สามารถเปลี่ยนเป็นภาษาอังกฤษได้\n5. เพิ่มกล่องให้เราใส่ข้อมูลให้เราติดต่อกลับ (email phone) ",
+    "title": "หาคนแก้เว็บไซต์ให้สวยงามค่ะ (wordpress)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "1500",
+    "is_anonymous": true,
+    "inserted_at": "2026-11-30T14:13:39.552299Z",
+    "updated_at": "2026-11-30T14:13:40.900479Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2;iPhone;11.18.0-6005992"
+    },
+    "user_id": "958f9ce6-e6cc-4d92-b395-12e5a8f8778f",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2026-12-30T14:13:39.502952Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2026-12-02",
+    "freelance_offers_count": 13,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "1500",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-01T00:29:36.473Z"
+  },
+  {
     "id": "2c0e6b66-dd1c-48de-a091-e93ca2060c29",
     "status": "open",
     "tag": {
@@ -243,201 +341,5 @@
       "ออกแบบ UX UI"
     ],
     "matchedAt": "2026-11-30T11:54:33.034Z"
-  },
-  {
-    "id": "e46dd640-200e-47ee-a113-06391ed3d1dd",
-    "status": "open",
-    "tag": {
-      "id": "b561a88b-03e5-4f03-8a6d-ba169671797d",
-      "name": "อื่นๆ",
-      "sort": 99
-    },
-    "type": "freelance",
-    "description": "กำลังมองหาอาสาสมัครร่วมทดสอบเกมมือถือ Android ที่กำลังพัฒนา เพื่อประเมินประสบการณ์การเล่นและตรวจสอบการทำงานของระบบเกมก่อนเปิดให้บริการอย่างเป็นทางการ\n\n\nขอบเขตงาน\n- ทดลองเล่นเกมบนอุปกรณ์ Android (มือถือหรือแท็บเล็ต)\n- ทดสอบระบบควบคุมและฟังก์ชันต่าง ๆ ภายในเกม\n- สังเกตปัญหาหรือข้อผิดพลาดที่พบระหว่างเล่น\n- ส่งภาพหน้าจอประกอบผลการทดสอบ\n- แสดงความคิดเห็นหรือข้อเสนอแนะเพื่อปรับปรุงเกม\n\nคุณสมบัติ\n- มีอุปกรณ์ Android สำหรับทดสอบ\n- ติดตั้งเกมและคงสถานะเข้าร่วมการทดสอบต่อเนื่องอย่างน้อย 14 วัน\n- ไม่จำเป็นต้องเล่นเกมทุกวัน\n- ไม่ถอนการติดตั้งเกมหรือกดออกจากโปรแกรมทดสอบก่อนครบกำหนด 14 วัน\n- ส่งภาพหน้าจอเพื่อยืนยันการทดลองเล่นตามที่กำหนด\n\nสามารถทดลองเล่นเกมตามระยะเวลาที่กำหนด\n\nให้ข้อมูลและข้อเสนอแนะตามประสบการณ์จริง\n\nค่าตอบแทน: 100 บาท / คน\n\nหมายเหตุ: เป็นการทดสอบระบบและประสบการณ์การใช้งานเกมเท่านั้น ไม่จำเป็นต้องให้คะแนนหรือเขียนรีวิวบน Google Play",
-    "title": "รับสมัครผู้ทดสอบเกมมือถือ Android (Game Tester)",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "100",
-    "is_anonymous": false,
-    "inserted_at": "2026-11-29T15:57:18.026277Z",
-    "updated_at": "2026-11-29T15:57:19.429633Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "user_id": "a19d9a23-86fc-4855-aab1-36a44abb2428",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2026-12-29T15:57:18.007253Z",
-    "already_offered": false,
-    "business_type": null,
-    "deadline_at": "2026-12-14",
-    "freelance_offers_count": 7,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "a19d9a23-86fc-4855-aab1-36a44abb2428",
-      "username": "supapitpnc",
-      "display_name": "supapitpnc",
-      "image_url": "https://storage.googleapis.com/fastwork-static/5ce48e07-1a40-488c-b839-d7570d73a969.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "100",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-11-29T20:56:49.140Z"
-  },
-  {
-    "id": "51eb8c5e-b1a3-49c4-9063-9f80a2adf7f2",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "เอาข้อมูลที่แสดงผลในgoogleออกได้จริง ไม่ว่าจะลิ้งไหน สามารถนำออกได้จริง เวลาพิมค้นหา พอผลลัพธ์ขึ้นมา แล้วมีบางผลลัพธ์ที่ลิ้งกับเวปมันขึ้นมา สามารถนำออกให้ได้",
-    "title": "หาคนเอาข้อมูลที่ขึ้นในgoogleออก",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": true,
-    "inserted_at": "2026-11-29T14:13:11.695942Z",
-    "updated_at": "2026-11-29T14:13:13.521280Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.18.0-6005992"
-    },
-    "user_id": "799dcd4d-b966-4290-b9b1-79f39a22afaf",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2026-12-29T14:13:11.678670Z",
-    "already_offered": false,
-    "business_type": null,
-    "deadline_at": null,
-    "freelance_offers_count": 3,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-11-29T20:56:47.970Z"
-  },
-  {
-    "id": "b2e992a1-de4e-48da-9573-72a05c5946ae",
-    "status": "open",
-    "tag": {
-      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
-      "name": "กราฟิกดีไซน์",
-      "sort": 7
-    },
-    "type": "freelance",
-    "description": "รายละเอียดงาน\n\n• ออกแบบเนื้อหาภายในสมุด จำนวน 4 หน้าแรก (Prototype)\n• ขนาด A5 แนวตั้ง\n• มีทั้งข้อความ ช่องเขียนบันทึก ตาราง และกราฟิกประกอบ\n• ออกแบบให้เหมาะกับการใช้งานจริงและเตรียมพร้อมสำหรับการพิมพ์\n\nสไตล์ที่ต้องการ\n\n• Sport Lifestyle / Modern / Minimal\n• ดูทันสมัย มีความเป็น Sport Fashion\n• โทนสีดำ ขาว และเขียวนีออน\n• ดูพรีเมียม แต่สนุกและใช้งานง่าย ไม่เป็นทางการจนเกินไป\n\nสิ่งที่ต้องการได้รับ\n\n• ไฟล์ PDF พร้อมสำหรับตรวจสอบและพิมพ์\n• ไฟล์ต้นฉบับที่สามารถแก้ไขได้\n\nหากมีผลงานออกแบบแนว Editorial, Magazine, Journal หรือ Sport Design สามารถส่ง Portfolio มาให้พิจารณาได้ครับ\n\nงบประมาณ: เสนอราคาได้ / สามารถพูดคุยตกลงกันได้ตามขอบเขตงาน\n\nขอบคุณครับ",
-    "title": "หานักออกแบบกราฟิก / Graphic Designerต้องการจ้างออกแบบสมุดบันทึกสำหรับนักฟุตบอล ภายใต้แบรนด์ CKBALLER ชื่อโปรเจกต์ THE PLAYER JOURNAL – VOL.01",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "500",
-    "is_anonymous": false,
-    "inserted_at": "2026-11-29T09:09:43.317955Z",
-    "updated_at": "2026-11-29T09:09:44.589805Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS17.6.1;iPhone;11.18.0-6005992"
-    },
-    "user_id": "60c381fa-2fbc-4f2f-abee-c0970ed16cff",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2026-12-29T09:09:43.274700Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 6,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "60c381fa-2fbc-4f2f-abee-c0970ed16cff",
-      "username": "cktontula",
-      "display_name": "cktontula",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/60c381fa-2fbc-4f2f-abee-c0970ed16cff/profile/23373264-c6bd-4266-a9dd-7326fb4eb789.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "500",
-    "matchedCategories": [
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-11-29T12:45:49.709Z"
-  },
-  {
-    "id": "96f36d00-1fcf-459e-bf29-cf9c6a58070f",
-    "status": "open",
-    "tag": {
-      "id": "768c1259-c5e6-4b1a-99fb-26d67458cd77",
-      "name": "ไลฟ์สไตล์",
-      "sort": 2
-    },
-    "type": "freelance",
-    "description": "🚀 FASTLANE LV. | CAREER\n🌍 PROFESSIONAL GAMING ORGANIZATION\n\n🎮 เปิดรับสมัคร Freelance\n🎲 ตำแหน่ง GACHA REROLL จำนวน 20 ตำแหน่ง\n\nร่วมปฏิบัติงานด้านการรีโรลตัวละครและสุ่มกาชาในเกมออนไลน์ พร้อมพัฒนาทักษะและทำงานร่วมกับทีม FASTLANE LV.\n\n👤 คุณสมบัติผู้สมัคร\n✅ อายุ 18 ปีขึ้นไป\n✅ มีความรู้และความเข้าใจระบบ Gacha\n✅ มีความละเอียดรอบคอบและรับผิดชอบ\n✅ สามารถทำงานตามเป้าหมายและเวลาที่กำหนดได้\n\n💻 สเปคคอมพิวเตอร์ขั้นต่ำ\n- RAM 32GB ขึ้นไป\n- CPU AMD Ryzen 5 หรือ Intel Core i5 ขึ้นไป\n- รองรับการใช้งานโปรแกรมจำลอง Android (Emulator)\n- มีอินเทอร์เน็ตที่เสถียร\n\n🎓 มีแนวทางสอนงานและฝึกทักษะตามระบบการทำงาน\n\n💼 รูปแบบงาน: Freelance\n📩 พิจารณาผู้สมัครตามคุณสมบัติและความเหมาะสม\n\nFASTLANE LV.\nPLAY PROFESSIONALLY. GROW TOGETHER.",
-    "title": "🎮 เปิดรับสมัคร Freelance นักเล่นเกมมืออาชีพ 🎲 Gacha Reroll 20 ตำแหน่ง",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "50000",
-    "is_anonymous": false,
-    "inserted_at": "2026-11-29T07:12:54.703592Z",
-    "updated_at": "2026-11-29T07:12:55.811110Z",
-    "brief_url": "https://fastlanelv-apply.pages.dev/",
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "user_id": "96ae7ddb-cf5b-4d43-ba7e-cb93446f88f4",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2026-12-29T07:12:54.631997Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 3,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "96ae7ddb-cf5b-4d43-ba7e-cb93446f88f4",
-      "username": "fastlanelv10",
-      "display_name": "FastlaneLV",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/96ae7ddb-cf5b-4d43-ba7e-cb93446f88f4/profile/8642df04-1bb9-489e-910c-d39d67c217b7.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "50000",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-11-29T12:45:47.791Z"
   }
 ]
