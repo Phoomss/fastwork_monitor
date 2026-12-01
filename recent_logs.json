@@ -1,9 +1,5 @@
 [
-  "[2026-12-01T00:29:37.770Z]     Notification sent successfully.",
-  "[2026-12-01T00:29:37.616Z]   FOUND NEW TARGET JOB: หาคนแก้ tts ข้อความล้มเหลวบ่อย ใช้เวลานาน (Cats: พัฒนาแอปพลิเคชัน) (Budget: 300 THB)",
-  "[2026-12-01T00:29:36.615Z]     Notification sent successfully.",
-  "[2026-12-01T00:29:36.473Z]   FOUND NEW TARGET JOB: หาคนแก้เว็บไซต์ให้สวยงามค่ะ (wordpress) (Cats: พัฒนาเว็บไซต์) (Budget: 1500 THB)",
-  "[2026-12-01T00:29:35.474Z] Checking Fastwork for new job posts...",
-  "[2026-12-01T00:29:35.473Z] Auto-cleanup: Removed 90 seen job tracking IDs older than 1 day(s).",
-  "[2026-12-01T00:29:35.470Z] Auto-cleanup: Removed 4 matched jobs older than 1 day(s)."
+  "[2026-12-01T16:28:12.315Z] Checking Fastwork for new job posts...",
+  "[2026-12-01T16:28:12.315Z] Auto-cleanup: Removed 62 seen job tracking IDs older than 1 day(s).",
+  "[2026-12-01T16:28:12.312Z] Auto-cleanup: Removed 5 matched jobs older than 1 day(s)."
 ]
