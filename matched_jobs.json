@@ -1,89 +1,40 @@
 [
   {
-    "id": "8f87c64e-647e-44a7-821c-b27a2ba04f13",
+    "id": "d5accdf7-9ef9-40d4-b57f-a7a0b2e433e1",
     "status": "open",
     "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
+      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
+      "name": "กราฟิกดีไซน์",
+      "sort": 7
     },
     "type": "freelance",
-    "description": "หาคนแก้ tts ข้อความล้มเหลวบ่อย ใช้เวลานาน\n\n-หาคนแก้ครับ ใช้เวลาในการแปลงข้อความนาน ล้มเหลวเยอะมาก \n\n-tts preamwadee",
-    "title": "หาคนแก้ tts ข้อความล้มเหลวบ่อย ใช้เวลานาน",
+    "description": "ประเภทงาน: Graphic Design / Advertising Design / Vehicle Sticker Design\n\nรายละเอียดโครงการ\n\nต้องการจ้างนักออกแบบกราฟิกมืออาชีพ เพื่อออกแบบสติ๊กเกอร์ติดกระจกรถยนต์ สำหรับธุรกิจจำหน่ายไข่ไก่และไข่เป็ดสด โดยมีวัตถุประสงค์เพื่อใช้เป็นสื่อโฆษณาเคลื่อนที่ (Mobile Billboard) สร้างการจดจำแบรนด์และเพิ่มช่องทางการติดต่อสั่งซื้อสินค้า\n\nขอบเขตงาน (Scope of Work)\n\nออกแบบสติ๊กเกอร์ 1 ชิ้นงาน โดยมีองค์ประกอบดังนี้\n\n1. ชื่อร้านและเบอร์โทรศัพท์\n2. ภาพประกอบไข่ไก่และไข่เป็ด\n3. ข้อความโฆษณาที่สื่อถึงสินค้าและจุดขาย\n4. พื้นที่สำหรับ QR Code เชื่อมต่อ LINE Official Account\n5. ออกแบบให้เหมาะสมกับพื้นที่กระจกรถยนต์\n\nแนวทางการออกแบบ\n\n* Mood & Tone: Bright, Friendly, Fresh, Clean\n* ใช้สีที่สื่อถึงความสดใหม่และความสะอาด\n* ตัวอักษรต้องอ่านง่ายและมองเห็นได้จากระยะไกล\n* องค์ประกอบต้องไม่แน่นจนเกินไป\n* ให้ความสำคัญกับ Contrast และ Visual Hierarchy\n* สามารถนำไปผลิตเป็นสติ๊กเกอร์ติดรถยนต์ได้จริง\n\nสิ่งที่ต้องส่งมอบ (Deliverables)\n\n* ไฟล์ Artwork สำหรับตรวจสอบและอนุมัติ\n* ไฟล์ต้นฉบับที่สามารถแก้ไขได้ เช่น AI หรือ PSD\n* ไฟล์พร้อมพิมพ์ เช่น PDF / EPS / AI\n* ไฟล์ภาพ Preview หรือ Mockup แสดงตัวอย่างเมื่อนำไปติดบนรถยนต์\n* กำหนดขนาดงานและระยะตัดตกตามข้อกำหนดของโรงพิมพ์\n\nคุณสมบัติฟรีแลนซ์\n\n* มีประสบการณ์ด้าน Graphic Design\n* หากมี Portfolio งานสติ๊กเกอร์รถยนต์ งานป้ายโฆษณา หรืองานพิมพ์ จะได้รับการพิจารณาเป็นพิเศษ\n* เข้าใจหลักการออกแบบสำหรับงานพิมพ์จริง\n* สามารถให้คำแนะนำเรื่องวัสดุและการผลิตได้\n\nข้อมูลที่ต้องการจากผู้เสนอราคา\n\nกรุณาระบุ:\n\n1. ราคาค่าออกแบบทั้งหมด\n2. ระยะเวลาดำเนินงาน\n3. จำนวนรอบการแก้ไขที่รวมในราคา\n4. โปรแกรมและรูปแบบไฟล์ที่จะส่งมอบ\n5. ตัวอย่าง Portfolio ที่เกี่ยวข้องอย่างน้อย 2-3 ผลงาน\n\nงบประมาณ: ขอรับข้อเสนอราคาเพื่อพิจารณาเปรียบเทียบ\n\nหมายเห���ุ: ต้องการฟรีแลนซ์ที่สามารถออกแบบงานให้พร้อมสำหรับการผลิตจริง โดยคำนึงถึงความเหมาะสมของพื้นที่กระจกและการติดตั้งบนรถยนต์",
+    "title": "จ้าง Freelance Graphic Designer ออกแบบสติ๊กเกอร์ติดกระจกรถยนต์",
     "is_owner": false,
     "source": "jobboard_app_jobboard_home_floating-button",
     "files": [],
     "kind": "standard",
-    "budget": "300",
-    "is_anonymous": false,
-    "inserted_at": "2026-11-30T21:15:24.669081Z",
-    "updated_at": "2026-11-30T21:15:26.155792Z",
+    "budget": "0",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-02T10:46:26.440283Z",
+    "updated_at": "2026-12-02T10:46:27.671116Z",
     "brief_url": null,
     "processed_user_agent": {
       "isMobile": true,
-      "source": "Android17;SM-S938B;11.18.0-6005992"
+      "source": "iOS27.2.1;iPhone;11.18.0-6005992"
     },
-    "user_id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
+    "user_id": "fbd509a1-71dd-4f60-a248-0cc6b642ae4d",
     "is_fastwork_pick": false,
     "company_display_name": null,
     "company_image_url": null,
-    "expired_at": "2026-12-30T21:15:24.652485Z",
+    "expired_at": "2027-01-01T10:46:26.419226Z",
     "already_offered": false,
     "business_type": null,
-    "deadline_at": "2026-12-05",
-    "freelance_offers_count": 0,
+    "deadline_at": null,
+    "freelance_offers_count": 5,
     "is_official": false,
     "require_english_speaker": false,
     "usage_type": "personal",
-    "user_profile": {
-      "id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-      "username": "supawit.14",
-      "display_name": "supawitma.14",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "300",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-01T00:29:37.616Z"
-  },
-  {
-    "id": "2c1d9287-92e8-49d8-b881-9a8e8cc436a3",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "ตอนนี้มีเว็บไซต์ ทำจาก wordpress ต้องการ\n1. แก้ให้สวยขึ้น \n2. เพิ่มหน้าเกี่ยวกับเรา (บริษัท)\n3. เพิ่มให้สามารถทำ seo ได้ \n4. เพิ่มให้สามารถเปลี่ยนเป็นภาษาอังกฤษได้\n5. เพิ่มกล่องให้เราใส่ข้อมูลให้เราติดต่อกลับ (email phone) ",
-    "title": "หาคนแก้เว็บไซต์ให้สวยงามค่ะ (wordpress)",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "1500",
-    "is_anonymous": true,
-    "inserted_at": "2026-11-30T14:13:39.552299Z",
-    "updated_at": "2026-11-30T14:13:40.900479Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2;iPhone;11.18.0-6005992"
-    },
-    "user_id": "958f9ce6-e6cc-4d92-b395-12e5a8f8778f",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2026-12-30T14:13:39.502952Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": "2026-12-02",
-    "freelance_offers_count": 13,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
     "user_profile": {
       "id": null,
       "username": null,
@@ -91,10 +42,10 @@
       "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
     },
     "freelance_offers": null,
-    "budget_2": "1500",
+    "budget_2": null,
     "matchedCategories": [
-      "พัฒนาเว็บไซต์"
+      "ออกแบบ UX UI"
     ],
-    "matchedAt": "2026-12-01T00:29:36.473Z"
+    "matchedAt": "2026-12-02T14:00:14.148Z"
   }
 ]
