@@ -1,37 +1,86 @@
 [
   {
-    "id": "b08513cb-a8c7-4c88-b52d-9aa0f7e6f56c",
+    "id": "57deaf21-eee2-49f7-8b4d-fe0d3968b33c",
     "status": "open",
     "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
     },
-    "type": "part-time",
-    "description": "ขอคนเฟรนลี่ นอนดึก\nอยากได้คนที่มี laptop หรือ pc \nมาช่วยทดลองเกม ต้องการทราบ feedback ละก็อยู่กันเป็นเพื่อนยาวๆ ช่วยกันห���จุดบกพร่อง แล้วเดี๋ยวผมแก้ อาจไม่ต้องเสร็จก็ได้ถ้าดึกเกินไป แต่ก็ขอคนสะดวกจริงๆครับ ราคาถ้าไม่ติดจริงๆ งบน้อย ร้อยบาทครับ🙏😭",
-    "title": "หาเพื่อนโทรคุยนั่งทำงาน",
+    "type": "freelance",
+    "description": "หาคนยิงแอดให้ไปแสดงผลตามแอปต่างๆ หรือเว็บไซต์ อย่างเช่นพวกแอปหนังสั้น ซีรี่ย์ หรือเกมมือถือ\nเช่นเวลาเล่นเกมจะมีแอดขึ้นระหว่างเล่น",
+    "title": "คนยิงตามแอปต่างๆ",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "99999",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-04T13:33:50.908594Z",
+    "updated_at": "2026-12-04T13:33:52.703918Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+    },
+    "user_id": "94741c27-a1ca-40c7-a8ec-6d32929446c0",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-03T13:33:50.858953Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 2,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "94741c27-a1ca-40c7-a8ec-6d32929446c0",
+      "username": "4sl2m33l",
+      "display_name": "สมปอง ลองยา",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "99999",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-04T17:39:09.453Z"
+  },
+  {
+    "id": "fe7b06db-db9b-4974-80db-c77fba3dc0fe",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "หาคนช่วยเขียนโปรแกรม เขียนแอป ค่ะ เป็นโปรเจคเล็ก ๆ  ตอนนี้รายละเอียดเสร็จแล้ว ต้องการคนช่วยแก้โค้ด เขียนโค้ดเพิ่ม เพื่อให้ Run ได้ รายละเอียดงานเพิ่มเติม คุยในแชทนะคะ",
+    "title": "หาคนเขียนโปรแกรม โปรเจค",
     "is_owner": false,
     "source": "jobboard_app_jobboard_home_floating-button",
     "files": [],
     "kind": "standard",
-    "budget": "100",
+    "budget": "0",
     "is_anonymous": true,
-    "inserted_at": "2026-12-03T16:18:42.442052Z",
-    "updated_at": "2026-12-03T16:18:44.280134Z",
+    "inserted_at": "2026-12-04T10:14:30.925364Z",
+    "updated_at": "2026-12-04T10:14:31.766261Z",
     "brief_url": null,
     "processed_user_agent": {
       "isMobile": true,
-      "source": "iOS17.5.1;iPad;11.18.0-6005992"
+      "source": "iOS27.2;iPhone;11.18.0-6005992"
     },
-    "user_id": "3321a846-9e8c-4447-b528-c8c3f5f678b6",
+    "user_id": "b9901886-fbea-49e2-9ad5-176430a8e85e",
     "is_fastwork_pick": false,
     "company_display_name": null,
     "company_image_url": null,
-    "expired_at": "2027-01-02T16:18:42.422631Z",
+    "expired_at": "2027-01-03T10:14:30.907212Z",
     "already_offered": false,
     "business_type": null,
     "deadline_at": null,
-    "freelance_offers_count": 0,
+    "freelance_offers_count": 15,
     "is_official": false,
     "require_english_speaker": false,
     "usage_type": "personal",
@@ -42,108 +91,11 @@
       "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
     },
     "freelance_offers": null,
-    "budget_2": "100",
+    "budget_2": null,
     "matchedCategories": [
+      "พัฒนาเว็บไซต์",
       "พัฒนาแอปพลิเคชัน"
     ],
-    "matchedAt": "2026-12-03T16:20:58.984Z"
-  },
-  {
-    "id": "0bbdd109-99a6-48cb-8ce6-f18a13c7f578",
-    "status": "open",
-    "tag": {
-      "id": "16aef900-7df8-4f9c-8c9b-b5118f51da2f",
-      "name": "จัดการร้านค้าออนไลน์",
-      "sort": 15
-    },
-    "type": "contract",
-    "description": "ตำแหน่ง : Shopify Manager (Backend)  \nสถานที่ทำงาน : Remote กรุงเทพมหานคร, ประเทศไทย\nวันที่เริ่มงาน: เริ่มงานได้ทันที \nค่าตอบแทน: ตามตกลง (สามารถเจรจาได้)\nลักษณะงาน\nผู้จัดการ Shopify (Backend) มีบทบาทสำคัญในการรับผิดชอบดูแลและบริหารจัดการด้านเทคนิคของแพลตฟอร์ม Shopify เพื่อสนับสนุนการดำเนินงานของร้านค้าออนไลน์ให้มีประสิทธิภาพ โดยจะทำงานร่วมกับทีมงานหลายฝ่าย เพื่อพัฒนาปรับปรุงกระบวนการทำงานด้านหลังบ้านและยกระดับการใช้งานของลูกค้าทั้งหมด\nหน้าที่ความรับผิดชอบหลัก\n•\tการจัดกา���ร้าน Shopify\no\tบริหารจัดการการดำเนินงานประจำวันของร้าน Shopify เช่น การอัปโหลดสินค้า การจัดการสินค้าคงคลัง และการประมวลผลคำสั่งซื้อ\n•\tการปรับปรุงระบบ Backend\no\tพัฒนากระบวนการ Backend เพื่อเพิ่มประสิทธิภาพในการจัดส่งคำสั่งซื้อ \n•\tประสานงานการใช้งานแอปพลิเคชัน\no\tติดตั้งและจัดการแอปพลิเคชันจาก 3rd party application เพื่อสร้างเสริมประสิทธิภาพการทำงาน เช่น ระบบจัดการสินค้าคงคลังหรือวิธีการจัดการแนวทางการขนส่ง\n•\tการจัดการข้อมูล\no\tดูแลความถูกต้องและความสอดคล้องของข้อมูลผลิตภัณฑ์ ราคา และตรวจสอบจำนวนสินค้าคงคลัง เพื่อให้การทำงานของเว็บไซต์มีความน่าเชื่อถือ\n•\tการสนับสนุนด้านเทคนิค\no\tแก้ไขปัญหาทางเทคนิคที่เกี่ยวข้องกับแพลตฟอร์ม Shopify เช่น ปัญหาเกี่ยวกับระบบการชำระเงินหรือการเช็คเอาต์\n•\t การวิเคราะห์และรายงาน\no\tติดตามประสิทธิภาพของเว็บไซต์และให้ข้อมูลเชิงลึกผ่านเครื่องมือวิเคราะห์เพื่อช่วยในการตัดสินใจและเพิ่มยอดขาย\nคุณสมบัติ:\n•\tมีประสบการณ์ในการจัดการร้านค้า Shopify หรือแพลตฟอร์ม E-Commerce \n•\tมีความเข้าใจและเชี่ยวชาญเกี่ยวกับการดำเนินงานด้านอีคอมเมิร์ซและกระบวนการหลังบ้าน\n•\tมีทักษะการสื่อสารที่ดีและสามารถทำงานร่วมกันในทีมได้อย่างมีประสิทธิภาพ",
-    "title": "Shopify Manager (Backend)  ",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "18000",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-03T13:04:36.517405Z",
-    "updated_at": "2026-12-03T13:04:37.752119Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "user_id": "79879e90-2f5b-44a2-b7ea-73742e808851",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-02T13:04:36.469472Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 5,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "18000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-03T16:20:57.875Z"
-  },
-  {
-    "id": "97ee0a3d-b108-44a5-add7-116ccb9894f2",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "freelance",
-    "description": "รับคอมมิชชัน 10% จากยอดจองขี่ม้า🐴\n\nPong Horse Park เชียงใหม่ เปิดรับครีเอเตอร์และผู้ทำคอนเทนต์สายท่องเที่ยว ไลฟ์สไตล์ และกิจกรรมกลางแจ้ง มาร่วม Affiliate Program เพื่อแนะนำกิจกรรมขี่ม้าเทรลและเรียนขี่ม้าให้กับคนที่กำลังมองหากิจกรรมในเชียงใหม่\n\nรูปแบบการร่วมงาน\nแนะนำกิจกรรมผ่านช่องทางของคุณ เช่น TikTok, Instagram, Facebook, YouTube หรือบล็อก โดยเลือกเล่าในสไตล์ที่เหมาะกับผู้ติดตามของคุณ ลูกค้าจองและชำระเงินกับ Pong Horse Park โดยตรงผ่านช่องทางแนะนำที่กำหนด\n\nค่าตอบแทน\nรับคอมมิชชัน 10% ของค่ากิจกรรมขี่ม้า จากรายการจองผ่านการแนะนำที่เข้าเงื่อนไขของโปรแกรม เช่น ลูกค้าจองขี่ม้าเทรลราคา 1,200 บาท คุณจะได้รับคอมมิชชัน 120 บาท\n\nวิธีสมัคร\nสมัครผ่านลิงก์: https://www.ponghorsepark.com/affiliate_login.php",
-    "title": "ครีเอเตอร์ร่วม Affiliate Program โปรโมตขี่ม้าเชียงใหม่ | Pong Horse Park",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "10000",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-03T13:02:10.191399Z",
-    "updated_at": "2026-12-03T13:02:12.039299Z",
-    "brief_url": "https://www.ponghorsepark.com/affiliate_login.php",
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.18.0-6005992"
-    },
-    "user_id": "f518d1e6-701c-4c36-8441-95b5dd5a0b3b",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-02T13:02:10.134704Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 0,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "f518d1e6-701c-4c36-8441-95b5dd5a0b3b",
-      "username": "ponystark",
-      "display_name": "ponystark",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/f518d1e6-701c-4c36-8441-95b5dd5a0b3b/profile/5459224e-93ac-46e2-b64b-a0c3e9bc4658.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "10000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-03T16:20:56.741Z"
+    "matchedAt": "2026-12-04T17:39:08.297Z"
   }
 ]
