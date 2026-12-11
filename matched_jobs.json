@@ -1,5 +1,201 @@
 [
   {
+    "id": "e3ee4278-9f6c-4f1a-9900-e8b456d874c8",
+    "status": "open",
+    "tag": {
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การตลาด",
+      "sort": 4
+    },
+    "type": "part-time",
+    "description": "พอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอ���ากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสม���ัติผู้สมัคร (ขอคนในวงการจริงนะครับ):",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "is_anonymous": true,
+    "budget": "100",
+    "inserted_at": "2026-12-11T02:02:55.214138Z",
+    "updated_at": "2026-12-11T02:02:56.293782Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "already_offered": false,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2026-12-13",
+    "expired_at": "2027-01-10T02:02:55.166741Z",
+    "freelance_offers_count": 3,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_id": "ed1d8e35-fea7-44f4-835b-5e305423e7ac",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-11T03:01:30.349Z"
+  },
+  {
+    "id": "4fee44b2-c1a7-4afb-bfe4-53da567ce421",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "“คุณหมอคะ... เวลารักษาสัตว์ก็เหนื่อยมากพอแล้ว อย่าให้งานเอกสารกลายเป็นภาระเพิ่มเลยคะ 🐶🐱”\n\n🐶 คลินิกสัตวแพทย์ขนาดเล็ก ยังใช้สมุดจดและ Excel จัดการทุกอย่างอยู่หรือเปล่าคะ?\n\n❤️ เราจึงกำลังเปิดรับคลินิกสัตวแพทย์ขนาดเล็ก เพื่อร่วมทดลองใช้ระบบบริหารคลินิก (MVP) ที่ทีมเราพัฒนาขึ้นเอง\n\nระบบถูกออกแบบให้ครอบคลุมกระบวนการทำงานหลักของคลินิก ตั้งแต่ต้นจนจบ \n\n🎯 เรากำลังมองหาคลินิกกลุ่มแรกที่มีคุณสมบัติดังนี้\n\n* เป็นคลินิกสัตวแพทย์ขนาดเล็ก\n\n* มีทีมงานประมาณ 1–3 คน\n\n* ปัจจุบันใช้กระดาษ สมุดจด หรือ Excel เป็นหลัก\n\n* ยังไม่มีระบบบริหารคลินิกโดยเฉพาะ\n\n* ยินดีทดลองใช้และให้ Feedback จากการทำงานจริง\n\nสิ่งที่คลินิกจะได้รับ\n\n* โอกาสทดลองใช้ระบบ MVP\n\n* ได้สัมผัสแนวทางการจัดการข้อมูลคลินิกในระบบเดียว\n\n* มีส่วนร่วมเสนอปัญหาและฟีเจอร์ที่อยากให้พัฒนา\n\n* ช่วยให้เราออกแบบระบบให้ตอบโจทย์การทำงานของคลินิกขนาดเล็กจริง ๆ\n\n\n📩 หากคุณเป็นเจ้าของคลินิกสัตวแพทย์และสนใจเข้าร่วมทดลองใช้\n\nสามารถคอมเมนต์คำว่า “สนใจ” หรือ Inbox มาพูดคุยกับเราได้เลยนะคะ\n\nยินดีรับฟังปัญหาและทำความเข้าใจกระบวนการทำงานของคลินิกก่อนค่ะ 😊",
+    "title": "หาคลินิกสัตวแพทย์ขนาดเล็ก เพื่อร่วมทดลองใช้ระบบบริหารคลินิก (MVP) ที่ทีมเราพัฒนาขึ้นเอง",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "is_anonymous": true,
+    "budget": "0",
+    "inserted_at": "2026-12-10T14:54:46.090049Z",
+    "updated_at": "2026-12-10T14:54:48.244361Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2.1 Mobile/15E148 Safari/604.1 Brave"
+    },
+    "already_offered": false,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-09T14:54:46.026638Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_id": "8afc6c71-099d-4f62-8a97-8ef20915b44e",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-11T03:01:29.223Z"
+  },
+  {
+    "id": "ffa8ec38-1bc7-4427-bee1-683be303cbff",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "หาอาสาสมัครเข้าร่วมวิจัยนิติศาสตร์สำหรับคนทำงานคลิกเวิร์กเกอร์\n\nหาคนทำงานคลิกเวิร์ก (Clickwork) ที่ทำงานผ่านแพลตฟอร์มหรือผ่านระบบออนไลน์และได้รับค่าตอบแทนตามจำนวนชิ้นงานที่สำเร็จ เช่น งานการติดป้ายกำกับข้อมูล,งานระบุหรือจำแนกวัตถุในรูปภาพ,งานคีย์ข้อมูล,งานจัดการเอกสารและข้อมูลออนไลน์,ตรวจสอบและกลั่นกรองเนื้อหาออนไลน์,ผู้ประเมินผลการค้นหาข้อมูลทางอินเทอร์เน็ต,ผู้ประเมินคุณภาพโฆษณา \n\nตัวอย่างบริษัท/แพลตฟอร์ม/แอพพลิเคชั่น เช่น TELUS Digital,Welo Data, OneForma,Clickworker,CrowdGen by Appen,OneForma,Toloka\n\nหาก สนใจตอบแบบสอบถามคัดกรองเบื้องต้นผ่าน (Google Forms) และได้รับการคัดเลือกสัมภาษณ์จะได้รับค่าชดเชยการเสียเวลาในการปฏิบัติงาน\n\nโดยนายไพรัตน์ เทพทองดี\nผู้ทำการวิจัยเรื่อง การพัฒนากฎหมายแรงงานสภาพการทำงานที่โปร่งใสและคาดการณ์ได้ในประเทศไทย\n",
+    "title": "หาอาสาสมัครเข้าร่วมวิจัยนิติศาสตร์สำหรับคนทำงานคลิกเวิร์กเกอร์",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "is_anonymous": false,
+    "budget": "500",
+    "inserted_at": "2026-12-10T14:39:42.145483Z",
+    "updated_at": "2026-12-10T14:39:43.471843Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Android16;2506BPN68G;11.18.0-6005992"
+    },
+    "already_offered": false,
+    "business_type": null,
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-09T14:39:42.128974Z",
+    "freelance_offers_count": 4,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_id": "64ac1875-32dc-4c2f-a940-f7f9349cd62d",
+    "user_profile": {
+      "id": "64ac1875-32dc-4c2f-a940-f7f9349cd62d",
+      "username": "beer.kimjongkook",
+      "display_name": "นายไพรัตน์ เทพทองดี",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/64ac1875-32dc-4c2f-a940-f7f9349cd62d/profile/64b13104-9ee4-4db3-8638-bd59d5a2cfa2.png"
+    },
+    "freelance_offers": null,
+    "budget_2": "500",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-11T03:01:28.106Z"
+  },
+  {
+    "id": "45294b6a-4c3e-4ff5-8a31-fe02cbd1545d",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "พอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื��อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได้เลยครับ",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "is_anonymous": false,
+    "budget": "100",
+    "inserted_at": "2026-12-10T12:45:31.923393Z",
+    "updated_at": "2026-12-10T12:45:34.225305Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "already_offered": false,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-09T12:45:31.873109Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+    "user_profile": {
+      "id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+      "username": "sarinalyn",
+      "display_name": "Sarinalyn",
+      "image_url": "https://storage.googleapis.com/fastwork-asset/profile-seller-default.png"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-11T03:01:26.483Z"
+  },
+  {
     "id": "8fbd06b0-d2cb-4288-ad0f-909761901da0",
     "status": "open",
     "tag": {
@@ -96,201 +292,5 @@
       "พัฒนาเว็บไซต์"
     ],
     "matchedAt": "2026-12-10T09:58:38.832Z"
-  },
-  {
-    "id": "6eafdb79-f385-4fab-93cb-6815c8c4abe2",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "ตามหานักบัญชีหรือผู้เชี่ยวชาญเรื่องภาษีเพื่อตรวจสอบแอปพลิเคชันบันทึกรายรับรายจ่ายพร้อมประมาณการภาษีในตัวอยากให้เช็คเรื่องตัวเลขว่าถูกต้องทางการจัด หมวดหมู่การลดหย่อนภาษี ภาษีหุ้นต่างประเทศ และส่วนอื่น��ในแอป",
-    "title": " หานักบัญชีหรือผู้เชี่ยวชาญเรื่องภาษี เพื่อตรวจสอบแอปรายรับรายจ่ายพร้อมประเมินการภาษี",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "is_anonymous": true,
-    "budget": "500",
-    "inserted_at": "2026-12-09T16:35:26.407422Z",
-    "updated_at": "2026-12-09T16:35:28.209408Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.18.0-6005992"
-    },
-    "already_offered": false,
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-08T16:35:26.391578Z",
-    "freelance_offers_count": 2,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_id": "4eb98b95-6ffc-4996-8f8f-987bc7b456a0",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "500",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-09T21:47:50.623Z"
-  },
-  {
-    "id": "2e5c573c-7d90-4e8f-86e7-44aa24cb1097",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "freelance",
-    "description": "มองหาคนร่วมทีมช่วยเชื่อมต่อเจ้าของธุรกิจที่ต้องการเว็บไซต์หรือระบบจัดการงานเฉพาะกิจการ เหมาะกับคนที่มีเครือข่ายผู้ประกอบการ ชอบค้นหาลูกค้า หรือมีประสบการณ์ด้านการประสานงานขาย ทำงานที่บ้าน 100% เลือกเวลาและกลุ่มธุรกิจที่ต้องการติดต่อเองได้\n\nบริการที่แนะนำ\nรับทำเว็บไซต์และระบบสำหรับธุรกิจตามความต้องการ เช่น ระบบจัดการสินค้า ระบบจองคิว ระบบจัดการลูกค้า ระบบงานภายในบริษัท และเว็บไซต์แนะนำกิจการ\n\nตัวอย่างกลุ่มลูกค้าที่ควรติดต่อ\n- อู่ซ่อมรถและร้านประดับยนต์\n- คลินิกและร้านเสริมสวย\n- ร้านขายส่งและตัวแทนจำหน่าย\n- บริษัทขนส่งและธุรกิจโลจิสติกส์\n- โรงงานและผู้ประกอบการ SME\n- ร้านค้าที่ใช้ Excel จัดการงานหลายขั้นตอน\n- ธุรกิจบริการที่ต้องการระบบเฉพาะของตัวเอง\n\nขั้นตอนการทำงาน\n1. ค้นหากิจการที่น่าจะมีความต้องการเว็บไซต์หรือระบบจัดการงาน\n2. ติดต่อแนะนำบริการตามบทพูดที่เตรียมให้\n3. สอบถามปัญหาและสิ่งที่ลูกค้าอยากปรับปรุงเบื้องต้น\n4. ส่งตัวอย่างระบบที่เกี่ยวข้องให้ลูกค้าดู\n5. ให้ลูกค้าติดต่อเพจร้านพร้อมและแจ้งชื่อนายหน้า ทีมงานจะรับรายละเอียด ประเมินราคา เสนอแนวทาง และปิดการขายเอง\n\nไม่ต้องเขียนโปรแกรม ไม่ต้องประเมินราคาหร��อรับผิดชอบงานพัฒนาระบบ มีลิงก์เดโม คลิปสอนใช้งาน 2 คลิป บทพูด และแนวทางตอบคำถามเรื่องราคาและการใช้งานให้\n\nตัวอย่างค่าตอบแทน\nงานมูลค่า 5,000 บาท รับ 1,000 บาท\nงานมูลค่า 8,000 บาท รับ 1,600 บาท\nงานมูลค่า 10,000 บาทขึ้นไป รับสูงสุด 2,000 บาท\nหากสำเร็จ 10 งานที่ได้รับค่าคอมเต็มเพดาน จะได้รับรวม 20,000 บาท\n\nเงื่อนไขการจ่ายเงิน\nค่าคอมมิชชัน 20% สูงสุด 2,000 บาทต่องาน ไม่มีค่าจ้างรายวัน ใช้ราคาที่ทีมงานกำหนด จ่ายผ่านออเดอร์ Fastwork หลังลูกค้าชำระครบ ไม่จ่ายตอนมัดจำ และไม่มีค่าคอมจากการต่ออายุรายปี\n\nวิธีเริ่มงาน\nแนะนำตัวพร้อมระบุกลุ่มธุรกิจที่ถนัดติดต่อ สามารถเริ่มจากเครือข่ายที่มีอยู่และร่วมงานต่อเนื่องได้",
-    "title": "หาลูกค้าทำเว็บและระบบธุรกิจ รับค่าคอม 20% สูงสุด 2,000 บาท/งาน",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "enterprise",
-    "is_anonymous": false,
-    "budget": "20000",
-    "inserted_at": "2026-12-09T12:24:07.351743Z",
-    "updated_at": "2026-12-09T12:24:08.568284Z",
-    "brief_url": "https://ranprom.com/",
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "already_offered": false,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-08T12:24:07.301922Z",
-    "freelance_offers_count": 0,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
-    "user_profile": {
-      "id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
-      "username": "warareok",
-      "display_name": "Warareok Banchee",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/b73a9c44-61a8-45c0-9efe-d670ec434045/profile/07aeeb2d-8334-44aa-ae2d-a189316b701f.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "20000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-09T21:47:49.455Z"
-  },
-  {
-    "id": "7cb7da53-838d-417a-8689-3b4b37bffdac",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "freelance",
-    "description": "กำลังหาคนร่วมทีมแนะนำเว็บไซต์ให้กับร้านค้าและเจ้าของธุรกิจที่ต้องการมีเว็บขายสินค้าเป็นของตัวเอง ทำงานที่บ้านได้ 100% เลือกวันและเวลาทำงานเองได้ เหมาะกับคนที่ชอบพูดคุย มีทักษะการค้นหาร้านค้า หรือเคยทำงานประสานงานขายมาก่อน\n\nสินค้าที่แนะนำ\nเว็บไซต์ร้านค้าออนไลน์ ราคา 5,900 บาท มีระบบสินค้า ตะกร้า และจัดการคำสั่งซื้อ\nดูตัวอย่างเว็บไซต์: https://ranprom.com/\n\nกลุ่มลูกค้าที่ควรติดต่อ\n- ร้านเสื้อผ้าและแฟชั่น\n- ร้านเครื่องสำอางและสกินแคร์\n- ร้านอาหารและขนมออนไลน์\n- ร้านวัสดุก่อสร้างและอุปกรณ์ช่าง\n- ร้านขายส่งและร้านค้าที่ขายผ่าน Facebook เป็นหลัก\n\nขั้นตอนการทำงาน\n1. ค้นหาร้านค้าที่มีแนวโน้มต้องการเว็บไซต์\n2. โทรหรือส่งข้อความแนะนำบริการตามบทพูดที่จัดเตรียมให้\n3. ส่งตัวอย่างเว็บไซต์ให้เจ้าของร้านลองใช้งาน\n4. สอบถามความสนใจเบื้องต้น\n5. ให้ลูกค้าติดต่อเพจร้านพร้อมและแจ้งชื่อนายหน้า ทีมงานจะรับช่วงต่อจนจบการขาย\n\nสิ่งที่ทีมงานจัดเตรียมให้\n- ลิงก์เว็บไซต์ตัวอย่างสำหรับส่งให้ลูกค้า\n- คลิปสอนใช้งาน 2 คลิป\n- บทพูดสำหรับโทรและส่งข้อความ\n- แนวทางตอบคำถามเรื่องราคาและความยากในการใช้งาน\nไม่จำเป็นต้องมีความรู้ด้านการเขียนเว็บไซต์\n\nตัวอย่างรายได้\nสำเร็จ 5 ราย รับ 5,000 บาท\nสำเร็จ 10 ราย รับ 10,000 บาท\n\nเงื่อนไขการจ่ายเงิน\nเป็นงานค่าคอมมิชชันเท่านั้น ไม่มีค่าจ้างรายวัน จำหน่ายตามราคาที่กำหนด จ่ายผ่านออเดอร์ Fastwork เมื่อลูกค้าชำระเงินครบ ไม่จ่ายในขั้นตอนมัดจำ และไม่มีค่าคอมจากการต่ออายุรายปี รายได้ขึ้นอยู่กับยอดขายที่สำเร็จจริง\n\nวิธีเริ่มงาน\nส่งข้อมูลแนะนำตัวสั้น ๆ พร้อมบอกว่าถนัดติดต่อร้านค้าประเภทไหน สามารถเริ่มจากกลุ่มเล็ก ๆ ก่อน และร่วมงานระยะยาวได้",
-    "title": "แนะนำเว็บไซต์ร้านค้าออนไลน์ รับ 1,000 บาท/ราย ไม่ต้องปิดการขาย",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "enterprise",
-    "is_anonymous": false,
-    "budget": "10000",
-    "inserted_at": "2026-12-09T12:22:05.526116Z",
-    "updated_at": "2026-12-09T12:22:07.079021Z",
-    "brief_url": "https://ranprom.com/",
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "already_offered": false,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-08T12:22:05.474666Z",
-    "freelance_offers_count": 1,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
-    "user_profile": {
-      "id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
-      "username": "warareok",
-      "display_name": "Warareok Banchee",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/b73a9c44-61a8-45c0-9efe-d670ec434045/profile/07aeeb2d-8334-44aa-ae2d-a189316b701f.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "10000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-09T21:47:48.359Z"
-  },
-  {
-    "id": "ebc291d0-3c9d-45b2-9bbf-c394e5bd3153",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "📢 รับสมัครผู้สนใจร่วมเป็นทีมที่ปรึกษาโครงการด้าน IT\n\n* จบ ป.ตรี สาขาด้าน IT หรือที่เกี่ยวข้อง\n* มีค่าตอบแทน ตามเงื่อนไข\n* สามารถทำควบคู่กับงานประจำได้ หากไม่ขัดกับเงื่อนไขการจ้าง\n\nใช้ CV และเอกสารวุฒิการศึกษาประกอบการเสนอทีมประมูลโครงการ\n\n",
-    "title": " รับสมัครผู้สนใจร่วมเป็นทีมที่ปรึกษาโครงการด้าน IT",
-    "is_owner": false,
-    "source": "jobboard_app_me-job_floating-button",
-    "files": [],
-    "kind": "standard",
-    "is_anonymous": false,
-    "budget": "2000",
-    "inserted_at": "2026-12-09T11:58:35.072068Z",
-    "updated_at": "2026-12-09T11:58:36.502776Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.0.1;iPhone;11.19.0-6005994"
-    },
-    "already_offered": false,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-08T11:58:35.023988Z",
-    "freelance_offers_count": 2,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_id": "443569ae-fb04-41d5-82ec-8bdff4edbe03",
-    "user_profile": {
-      "id": "443569ae-fb04-41d5-82ec-8bdff4edbe03",
-      "username": "nahhee",
-      "display_name": "รับทำโปรแกรมหน้าาา",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/443569ae-fb04-41d5-82ec-8bdff4edbe03/profile/87149c76-9f1c-464a-a8b1-66afa7d0a94d.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "2000",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-09T21:47:47.199Z"
   }
 ]
