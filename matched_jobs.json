@@ -1,5 +1,54 @@
 [
   {
+    "id": "2a053fdd-35de-414c-9dd5-cc37d78a9e3e",
+    "status": "open",
+    "tag": {
+      "id": "b561a88b-03e5-4f03-8a6d-ba169671797d",
+      "name": "อื่นๆ",
+      "sort": 99
+    },
+    "type": "part-time",
+    "description": "\n\nพอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟ��ดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได���เลยครับ\n",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_me-job_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-13T14:02:50.157060Z",
+    "updated_at": "2026-12-13T14:02:51.569316Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "user_id": "ed1d8e35-fea7-44f4-835b-5e305423e7ac",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-12T14:02:50.108219Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2026-12-14",
+    "freelance_offers_count": 1,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-13T15:27:33.025Z"
+  },
+  {
     "id": "bddf7f64-a4b9-4985-9e7b-3fe34f2da922",
     "status": "open",
     "tag": {
@@ -244,152 +293,5 @@
       "พัฒนาแอปพลิเคชัน"
     ],
     "matchedAt": "2026-12-13T01:57:44.044Z"
-  },
-  {
-    "id": "cc748645-f240-4880-8296-aeb7a11173fe",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "ต้องการพัฒนาแอปพลิเคชัน/ระบบบริหารจัดการภายในองค์กร รองรับผู้ใช้งานประมาณ 200 Users โดยรวมระบบรายงาน การสื่อสาร HR และ AI ไว้ในแพลตฟอร์มเดียว เพื่อเพิ่มประสิทธิภาพการทำงานและจัดเก็บข้อมูลอย่างเป็นระบบ\n\nฟังก์ชันหลัก\n\n1. Daily Report: Login แยกระดับตำแหน่งและหน้าที่, บันทึกเวลาเข้างาน, รายงานปัญหาพร้อมรูป/วิดีโอ, ระบุความรุนแรง และติดตามผู้รับผิดชอบตาม Workflow\n2. HR & Communication: บริหารข้อมูลบุคลากรและการสื่อสารภายในองค์กร\n3. AI & Data Analytics: AI ช่วยจำแนกและจัดหมวดหมู่ข้อมูล พร้อมวิเคราะห์แนวโน้มและคาดการณ์ปัญหาในอนาคต",
-    "title": "หาคนทำ app / ระบบสำหรับองค์กร",
-    "is_owner": false,
-    "source": "jobboard_app_me-job_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "50000",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-12T09:55:45.733221Z",
-    "updated_at": "2026-12-12T09:55:47.404711Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.6.2;iPhone;11.19.0-6005994"
-    },
-    "user_id": "0fdcea78-5196-4ad3-8de7-7d59c952a644",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-11T09:55:45.525558Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 2,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "0fdcea78-5196-4ad3-8de7-7d59c952a644",
-      "username": "charinj",
-      "display_name": "charinj",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "50000",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-12T10:07:16.674Z"
-  },
-  {
-    "id": "d22106a9-a6ff-4d3c-9016-c29d3a462aed",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "กำลังมองหาคนที่สนใจลองเล่นแอปโซเชียลใหม่ ๆ ก่อนเปิดให้บริการจริง\n\nรายละเอียดงาน\n\n* ดาวน์โหลดและสมัครสมาชิกแอป\n* ลองเล่นฟีเจอร์ต่าง ๆ ภายในแอป เช่น โพสต์ ห้องพูดคุย และเกม\n* ใช้งานตามปกติเหมือนเล่นแอปทั่วไป วันละประมาณ 15–30 นาที\n* แชร์ความคิดเห็นเกี่ยวกับการใช้งาน เช่น ชอบอะไร ใช้งานยากตรงไหน หรืออยากให้เพิ่มอะไร\n* ส่งความคิดเห็น 2 ครั้ง ระหว่างร่���มกิจกรรม (ช่วงแรกและช่วงท้าย)\n\nระยะเวลา: 14 วัน\n\nค่าตอบแทน: 100 บาท\n\nคุณสมบัติ\n\n* มีโทรศัพท์ Android\n* ชอบเล่นแอปโซเชียลหรือแอปพูดคุย\n* สามารถทดลองใช้งานและแชร์ความคิดเห็นได้ตามกำหนด\n* ไม่จำเป็นต้องมีประสบการณ์ทดสอบแอปมาก่อน\n\nสิ่งที่ได้รับ: ค่าตอบแทน 100 บาท หลังเข้าร่วมกิจกรรมครบตามเงื่อนไข",
-    "title": "หาคนเล่นแอปโซเชียล (Android) พร้อมแชร์ความคิดเห็น",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "100",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-12T07:56:55.290601Z",
-    "updated_at": "2026-12-12T07:56:56.723808Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.3.1;iPhone;11.19.0-6005994"
-    },
-    "user_id": "98ce8eb2-d976-4f68-8195-759ee0293b38",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-11T07:56:55.228231Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 7,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "100",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-12T10:07:15.575Z"
-  },
-  {
-    "id": "5e1d6da1-b876-4286-82b1-4fdbee280d45",
-    "status": "open",
-    "tag": {
-      "id": "2a0001e2-d5d9-4fb8-92da-f4a805c47044",
-      "name": "ไอทีโซลูชั่น",
-      "sort": 18
-    },
-    "type": "contract",
-    "description": "ตำแหน่งที่เปิดรับ\nIT Support\nIT Officer\nWeb Developer\nWebmaster\nFreelance IT / Web Developer\n\nลักษณะงาน (Job Description)\nด้านเว็บไซต์ (Website Development)\n- ออกแบบ สร้าง และพัฒนาเว็บไซต์ของบริษัท\n- ดูแลและปรับปรุงเว็บไซต์เดิมให้มีความทันสมัยและใช้งานง่าย\n- สามารถสร้างเว็บไซต์ด้วย WordPress หรือเขียนเว็บไซต์ด้วยตนเองได้\n- อัปเดตข้อมูลสินค้า บริการ รูปภาพ และบทความบนเว็บไซต์\n- ปรับปรุงเว็บไซต์ให้รองรับการใช้งานบนคอมพิวเตอร์และโทรศัพท์มือถือ (Responsive Design)\n- ปรับปรุงประสิทธิภาพและความเร็วของเว็บไซต์\n- ดูแลความปลอดภัยและแก้ไขปัญหาที่เกี่ยวข้องกับเว็บไซต์\n- เชื่อมต่อเว็บไซต์กับ Google Analytics, Google Search Console และเครื่องมือการตลาดออนไลน์\n- ประสานงานกับฝ่ายขายและฝ่ายการตลาดออนไลน์\n\nด้านระบบ IT (IT Support)\n- ดูแลระบบคอมพิวเตอร์และอ��ปกรณ์ IT ภายในบริษัท\n- ติดตั้งและแก้ไขปัญหา Hardware และ Software\n- ดูแลระบบ Network, Internet, Wi-Fi และ LAN\n- ดูแลระบบจัดเก็บข้อมูลและสำรองข้อมูล\n- ดูแลความปลอดภัยของระบบ IT ภายในบริษัท\n- เสนอแนวทางการนำเทคโนโลยีและ AI มาประยุกต์ใช้เพื่อเพิ่มประสิทธิภาพในการทำงาน\n\nคุณสมบัติผู้สมัคร (Qualifications)\n- มีความรู้และประสบการณ์ด้าน IT หรือการพัฒนาเว็บไซต์\n- สามารถสร้างและดูแลเว็บไซต์ด้วย WordPress ได้\n- มีความรู้ด้าน HTML, CSS, JavaScript, PHP หรือ MySQL จะพิจารณาเป็นพิเศษ\n- มีความรู้เกี่ยวกับ Domain, Hosting และระบบรักษาความปลอดภัยเว็บไซต์\n- มีความรู้ด้านระบบคอมพิวเตอร์และระบบเครือข่าย\n- สามารถวิเคราะห์และแก้ไขปัญหาด้าน IT ได้\n- มีความคิดสร้างสรรค์และพร้อมเรียนรู้เทคโนโลยีใหม่ ๆ\n- มีความรับผิดชอบและสามารถทำงานร่วมกับผู้อื่นได้ดี\n- หากมีประสบการณ์พัฒนาเว็บไซต์สำหรับธุรกิจอุตสาหกรรม หรือธุรกิจ B2B จะพิจารณาเป็นพิเศษ\n- หากมีความรู้ด้าน AI และระบบ Automation จะพิจารณาเป็นพิเศษ\n\nเงินเดือนหรือค่าบริการที่คาดหวัง\nวันที่พร้อมเริ่มงาน\n📍 สถานที่ทำงาน: บางพลี จ.สมุทรปราการ\n📞 ติดต่อสมัครงาน: ********** (คุณต้น)",
-    "title": "รับสมัครเจ้าหน้าที่ IT / IT Support / Web Developer (ประจำและฟรีแลนซ์)",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-12T03:45:21.653559Z",
-    "updated_at": "2026-12-12T03:45:22.894939Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "user_id": "21481450-1b18-442f-97c1-e52660b63128",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-11T03:45:21.602245Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 5,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "21481450-1b18-442f-97c1-e52660b63128",
-      "username": "hr_sungroup",
-      "display_name": "Sungroup",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/21481450-1b18-442f-97c1-e52660b63128/profile/0afc3996-71e4-4564-b261-4b6a005c3d7d.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-12T10:07:14.437Z"
   }
 ]
