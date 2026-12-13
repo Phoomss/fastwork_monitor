@@ -1,5 +1,251 @@
 [
   {
+    "id": "bddf7f64-a4b9-4985-9e7b-3fe34f2da922",
+    "status": "open",
+    "tag": {
+      "id": "a815a968-f264-4ff0-8713-8a7dc4c4b513",
+      "name": "สื่อออนไลน์",
+      "sort": 1
+    },
+    "type": "part-time",
+    "description": "\nพอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผม��่งลิงก์เว็บให้เริ่มงานได้เลยครับ\n",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-13T01:27:34.699346Z",
+    "updated_at": "2026-12-13T01:27:36.377506Z",
+    "user_id": "ed1d8e35-fea7-44f4-835b-5e305423e7ac",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2026-12-14",
+    "expired_at": "2027-01-12T01:27:34.644756Z",
+    "freelance_offers_count": 0,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-13T01:57:49.392Z"
+  },
+  {
+    "id": "793efafa-a586-41ba-8c74-8f63f7e1db38",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "ทำเว็ปไซด์บริษัทนายหน้าอสังหา ที่เหมาะกับคน 1 คนบริหารได้ เนื่องจากบริษัทขนาดเล็ก และมีเพียง 3 คน ทางเราอยากได้เว็ปที่ใช้งานง่าย ในราคาที่ไม่สูง\n\n1. ออกแบบและพัฒนาเว็บไซต์บริษัทในรูปแบบ\n2. รองรับ 2 ภาษา ได้แก่ ภาษาไทย/ภาษาอังกฤษ\n3. มีระบบค้นหาอสังหาริมทรัพย์สำหรับซื้อและเช่า\n4. สามารถค้นหาตามประเภทอสังหาริมทรัพย์ ทำเล ราคา และขนาดพื้นที่\n5. มีระบบจัดการประกาศอสังหาริมทรัพย์ (Property Management System)\n6. สามารถเพิ่ม แก้ไข ปรับเปลี่ยนสถานะ และลบประกาศผ่านระบบหลัง���้านได้ง่าย\n7. มีหน้ารายละเอียดอสังหาริมทรัพย์ พร้อมรูปภาพ วิดีโอ และแผนที่\n8. รองรับการใช้งา���บน Mobile, Tablet และ Desktop\n9. รองรับการทำ SEO เพื่อให้เว็บไซต์ติดอันดับบน Google \n10. เชื่อมต่อ Google Analytics และ Google Search Console\n11. เชื่อมต่อ LINE Official Account, WhatsApp และ Contact Form\n12. มีระบบจัดเก็บข้อมูลลูกค้าที่ติดต่อเข้ามา (Lead Generation) (ถ้าได้)",
+    "title": "website บริษัทนายหน้าอสังหาขนาดเล็ก",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "10000",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-13T00:46:30.055953Z",
+    "updated_at": "2026-12-13T00:46:32.078065Z",
+    "user_id": "97fa4b84-0dfd-43b0-b4c5-5040cf5b05b0",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2027-01-31",
+    "expired_at": "2027-01-12T00:46:30.003010Z",
+    "freelance_offers_count": 8,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บั���ชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "10000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-13T01:57:48.172Z"
+  },
+  {
+    "id": "52d6da9a-514d-40f2-be62-e415e2536de6",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "พอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน���อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได้เลยครับ\n",
+    "title": "ด่วน หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-12T12:06:21.153979Z",
+    "updated_at": "2026-12-12T12:06:22.868537Z",
+    "user_id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-11T12:06:21.075904Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+      "username": "sarinalyn",
+      "display_name": "Sarinalyn",
+      "image_url": "https://storage.googleapis.com/fastwork-asset/profile-seller-default.png"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-13T01:57:47.039Z"
+  },
+  {
+    "id": "8a4f0783-8f6c-4425-9f9d-2f0777ad8467",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "พอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได้เลยครับ\n",
+    "title": "ด่วน หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-12T12:06:20.952777Z",
+    "updated_at": "2026-12-12T12:06:22.649720Z",
+    "user_id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-11T12:06:20.903044Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+      "username": "sarinalyn",
+      "display_name": "Sarinalyn",
+      "image_url": "https://storage.googleapis.com/fastwork-asset/profile-seller-default.png"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-13T01:57:45.893Z"
+  },
+  {
+    "id": "e611a488-45aa-4896-85a7-47f8fc341214",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "โปรเจกต์: พัฒนาระบบหลังบ้านเชื่อมต่อแอป Kachi เพื่อเติมเหรียญอัตโนมัติ\n\nกำลังมองหา Freelance Developer ที่มีประสบการณ์ด้าน Backend Development, API Integration และ Workflow Automation เพื่อร่วมพัฒนาระบบหลังบ้านสำหรับร้านจำหน่ายเหรียญในแอป Kachi\n\n1. รายละเอียดโปรเจกต์\n\nปัจจุบันร้านค้ามีบัญชีสำหรับจำหน่ายเหรียญในแอป Kachi โดยต้องดำเนินการเติมเหรียญด้วยตนเอง ได้แก่\n\n1. Login เข้าบัญชีร้านค้า\n2. เลือกเมนูเติมเหรียญ\n3. กรอกรหัสธุรกรรม\n4. กรอก Kachi ID ของลูกค้า\n5. ระบุจำนวนเหรียญ\n6. กดแลกเปลี่ยนเพื่อเติมเหรียญ\n\nเป้าหมาย: ต้องการพัฒนาระบบหลังบ้านให้สามารถเชื่อมต่อและดำเนินการเติมเหรียญอัตโนมัติได้ รองรับการทำงาน 24 ชั่วโมง โดยไม่ต้องมีคนคอยเข้าแอปและกดรายการเอง\n\n2. ขอบเขตงานเบื้องต้น\n\n* ศึกษาความเป็นไปได้ในการเชื่อมต่อ Kachi\n* ตรวจสอบ API หรือช่องทาง Integration ที่ได้รับอนุญาต\n* พัฒนา Backend และระบบจัดการธุรกรรม\n* เชื่อมต่อข้อมูล Kachi ID และจำนวนเหรียญ\n* พัฒนาระบบ Automation สำหรับเติมเหรียญ\n* ตรวจสอบผลลัพธ์และจัดการรายการผิดพลาด\n* ออกแบบระบบให้ทำงานต่อเนื่อง 24/7\n\n3. คุณสมบัติที่ต้องการ\n\n* มีประสบการณ์ Backend Development\n* เชี่ยวชาญ API Integration\n* มีประสบการณ์ Workflow Automation\n* เข้าใจ Authentication และ Transaction System\n* สามารถวิเคราะห์ Technical Feasibility ได้\n\nหากเคยทำระบบ Top-up, Digital Wallet หรือ Payment Integration จะพิจารณาเป็นพิเศษ\n\n4. ข้อมูลที่ต้องการจากผู้สมัคร\n\n1. Portfolio / ผลงานที่ผ่านมา\n2. Tech Stack ที่ถนัด\n3. ประสบการณ์งานที่เกี่ยวข้อง\n4. แนวทางการพัฒนาโปรเจกต์นี้\n5. ระยะเวลาและงบประมาณที่ประเมิน\n\nหมายเหตุ: ขณะนี้ยังไม่ยืนยันว่า Kachi มี API สำหรับเชื่อมต่อระบบภายนอก จึงต้อ���การผู้พัฒนาที่สามารถศึกษาความเป็นไปได้ก่อนเริ่มงาน และเสนอแนวทางที่เหมาะสม โดยใช้ช่องทางที่ผู้ให้บริการอนุญาตเท่านั้น\n\nรูปแบบงาน: Freelance / Project-based\n\nสนใจร่วมงานสามารถส่ง Portfolio และรายละเอียดประสบการณ์เข้ามาได้เลยค่ะ",
+    "title": "ประกาศหาฟรีแลนซ์ Backend Developer / API Integration Developer",
+    "is_owner": false,
+    "source": "jobboard_web_seller-center_top-nav-bar",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-12T10:48:57.230028Z",
+    "updated_at": "2026-12-12T10:48:59.127611Z",
+    "user_id": "8afc6c71-099d-4f62-8a97-8ef20915b44e",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-11T10:48:57.178222Z",
+    "freelance_offers_count": 8,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2.1 Mobile/15E148 Safari/604.1 Brave"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์",
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-13T01:57:44.044Z"
+  },
+  {
     "id": "cc748645-f240-4880-8296-aeb7a11173fe",
     "status": "open",
     "tag": {
