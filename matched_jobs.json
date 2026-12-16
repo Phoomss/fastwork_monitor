@@ -1,5 +1,54 @@
 [
   {
+    "id": "ca6fa000-03b6-4b21-901f-8866e9067cd1",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "ขอบเขตงาน \n-เริ่มงานเร็วที่สุด\n-สามารถทำเวบให้เปิดใช้งานได้ต้นเดือน กุมภาพันธ์70\n-ทำโค้ดหลังบ้าน เพื่อใส่ข้อความ รูปภาพ และ layout ใหม่ เท่านั้น\n-ไม่ต้องออกแบบ หน้าเวบ\n-เวบเป็นแบบสื่อสาร one way ไม่มี interactive ใดๆ ไม่มีการกดช้อป แต่ให้มีช่องทางสื่อสารผ่านทาง request box เพราะจะไม่เผยแพร่ อีเมล์ หรือ เบอร์โทร ใครต้องการติดต่อให้ส่งข้อความ submit โดยส่งชื่อ emailผู้ที่ต้องการติดต่อ ข้อความ\n มาทาง request box \nงบประมาณ\n-ปรับปรุงเวบครั้งแรก ขอไม่เกิน 10,000 บาท \n-การแก้เวบในแต่ละครั้ง ไม่เกิน 3,000 บาท \n-ถ้าราคาตลาดสูงกว่านี้ ให้หาราคาที่ต่ำสุดและเหมาะสมมาเสนอก่อนค่ะ\n\n\n",
+    "title": "ปรับปรุงเวบไซต์",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-16T03:25:37.646224Z",
+    "updated_at": "2026-12-16T03:25:39.439740Z",
+    "user_id": "441c19da-3563-42d7-bb16-333e82c0643a",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2027-02-01",
+    "expired_at": "2027-01-15T03:25:37.592596Z",
+    "freelance_offers_count": 19,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS18.7.12;iPad;11.20.0-6005996"
+    },
+    "require_english_speaker": true,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "441c19da-3563-42d7-bb16-333e82c0643a",
+      "username": "naphatsawan02",
+      "display_name": "naphatsawan",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-16T07:50:38.988Z"
+  },
+  {
     "id": "5d568bee-12d9-43b8-a21a-211bcae2536a",
     "status": "open",
     "tag": {
@@ -96,152 +145,5 @@
       "พัฒนาเว็บไซต์"
     ],
     "matchedAt": "2026-12-15T16:57:29.090Z"
-  },
-  {
-    "id": "38393c01-a4ee-4949-a492-fabb061b9da6",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "🎙️ รับสมัครผู้เข้าร่วมบันทึกเสียงเป็นคู่ 2 คน รับค่าตอบแทนรวม 1,200 บาท\n\nเรากำลังรับสมัครผู้ที่มีอายุ 16–30 ปี เพื่อบันทึกเสียงคำว่า “Hey Celia” และ “Hi Celia” อย่างละ 100 ครั้ง ใช้เวลาบันทึกประมาณ 30 นาทีต่อคน\n\nผู้สมัครต้องสมัครเป็นคู่และมาบันทึกเสียงพร้อมกัน โดยเป็นผู้ชาย 1 คน และผู้หญิง 1 คน ทั้งสองคนต้องมีอายุ 16–30 ปี ไม่รับสมัครผู้ที่มาคนเดียว\n\n📍 สถานที่บันทึกเสียง\n\n3168 Studio  \nhttps://maps.app.goo.gl/4hteQE6jGTL4bRvz7\n\nก่อนสมัคร กรุณาตรวจสอบว่าทั้งสองคนสามารถเดินทางมาที่สตูดิโอและเข้าร่วมตามวันเวลาที่นัดหมายได้\n\n💰 ค่าตอบแทน\n\n- ค่าตอบแทนรวม 1,200 บาท สำหรับ 2 คน (คนละ 600 บาท)\n- ทั้งสองคนต้องมาบันทึกเสียงพร้อมกัน\n- รับค่าตอบแทนภายในวันเดียวกันหลังบันทึกเสียงเสร็จ\n\n✅ ขั้นตอนการสมัคร\n\n1. หาคู่เข้าร่วมโครงการ โดยต้องเป็นผู้ชาย 1 คน และผู้หญิง 1 คน\n2. ฟังตัวอย่างการออกเสียง “Hey Celia” และ “Hi Celia”\n3. ทั้งสองคนต้องส่งเสียงทดสอบของตนเอง โดยบันทึกในสถานที่เงียบและไม่มีเสียงรบกวน\n4. แจ้งชื่อและนามสกุลภาษาอังกฤษ อายุ และหมายเลขโทรศัพท์ของทั้งสองคน\n5. แจ้งวันและเวลาที่ทั้งสองคนสะดวกมาพร้อมกัน\n6. รอทีมงานตรวจสอบเสียงและยืนยันเวลานัดหมาย\n\n⚠️ เงื่อนไขสำคัญ\n\n- รับสมัครเป็นคู่เท่านั้น ไม่รับสมัครเดี่ยว\n- ผู้ที่เคยเข้าร่วมโครงการ ECAI แบบออนไลน์ยังสามารถสมัครเข้าร่วมโครงการนี้ได้\n- ผู้ที่เคยบันทึกเสียง Celia แบบออฟไลน์หรือที่สตูดิโอแล้วไม่สามารถสมัครซ้ำได้\n- ผู้เข้าร่วมแต่ละคนสามารถเข้าร่วมการบันทึกเสียงในสตูดิโอได้เพียง 1 ครั้ง\n- กรุณาอย่าเดินทางไปสตูดิโอก่อนได้รับการยืนยันจากทีมงาน\n\n🎧 ตัวอย่างการออกเสียง\n\nhttps://drive.google.com/file/d/1DjbklBFgafD2kmF57di8rza4zrc0SjSO/view?usp=sharing\n\n📅 กำหนดส่งงาน 19/12/2026\n\n💵 งบประมาณ 1,200 บาทต่อคู่",
-    "title": "รับสมัครผู้เข้าร่วมบันทึกเสียงเป็นคู่ 2 คน รับค่าตอบแทนรวม 1,200 บาท",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "1200",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-14T16:07:34.408715Z",
-    "updated_at": "2026-12-14T16:07:36.256795Z",
-    "brief_url": "https://drive.google.com/file/d/1DjbklBFgafD2kmF57di8rza4zrc0SjSO/view?usp=sharing",
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
-    },
-    "user_id": "9d7449df-fd31-49de-939a-61f183f3ffd2",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-13T16:07:34.361631Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": "2026-12-19",
-    "freelance_offers_count": 3,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "9d7449df-fd31-49de-939a-61f183f3ffd2",
-      "username": "aonkpdata03",
-      "display_name": "aonkpdata03",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "1200",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-14T23:31:41.980Z"
-  },
-  {
-    "id": "fec8a0bd-59d2-4334-8445-31fbab8f71d6",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "freelance",
-    "description": "หา user จริงทดสอบ Google Play Closed Testing โดยจำเป็นต้องมีมือถือ Android OS โดยทดสอบเล่น Application",
-    "title": "หา user จริงทดสอบ Google Play Closed Testing โดยจำเป็นต้องมีมือถือ Android OS โดยทดสอบเล่น Application",
-    "is_owner": false,
-    "source": "jobboard_app_me-job_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "100",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-14T13:15:32.392417Z",
-    "updated_at": "2026-12-14T13:15:33.514210Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
-    },
-    "user_id": "e3a80020-fc81-416f-b23e-481990f3741b",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-13T13:15:32.375454Z",
-    "already_offered": false,
-    "business_type": null,
-    "deadline_at": "2026-12-16",
-    "freelance_offers_count": 7,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "100",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-14T23:31:40.893Z"
-  },
-  {
-    "id": "2dfb2089-6bbb-4694-8eb7-d1ac48f23dbf",
-    "status": "open",
-    "tag": {
-      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
-      "name": "กราฟิกดีไซน์",
-      "sort": 7
-    },
-    "type": "freelance",
-    "description": "ต้องการหาคนรับทำไฟล์งาน Packaging ขนมจันอับ โดยมีแบบดีไซน์และ Reference ให้เรียบร้อยแล้ว เหลือเพียงนำแบบที่ออกแบบไว้ไปจัดทำเป็นไฟล์งานใน Adobe Illustrator\nรายละเอียดงาน\n\n* นำแบบ Packaging ที่มีอยู่ไปจัดทำเป็นไฟล์ Illustrator\n* จัดวางลวดลาย Pattern ลงบนกล่องตามแบบ\n* จัดทำไฟล์แบบคลี่ (Dieline) ให้ตรงกับรูปทรงกล่อง\n* ตั้งค่าเส้นไดคัท เส้นพับ และระยะตัดตก (Bleed) ให้ถูกต้อง\n* จัดทำ Mockup เพื่อแสดงภาพรวมของบรรจุภัณฑ์\n\nไฟล์ที่ต้องการ\n\n* ไฟล์ AI ที่สามารถแก้ไขได้\n* ไฟล์ PDF สำหรับตรวจสอบงาน\n* ไฟล์ Mockup Packaging",
-    "title": "หาคนรับทำไฟล์ Packaging ใน Adobe Illustrator ด่วน",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "800",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-14T12:25:23.663378Z",
-    "updated_at": "2026-12-14T12:25:25.615254Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
-    },
-    "user_id": "ce85d09e-9d8f-4195-9624-5d76e6931d80",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-13T12:25:23.561825Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": "2026-12-15",
-    "freelance_offers_count": 4,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "800",
-    "matchedCategories": [
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-12-14T23:31:39.719Z"
   }
 ]
