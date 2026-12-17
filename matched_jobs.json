@@ -1,5 +1,152 @@
 [
   {
+    "id": "c75fbcf6-6fa5-432c-ab67-4b5b3987f204",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "พอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปป��ับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไ���่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได้เลยครับ\n",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-17T04:38:09.529833Z",
+    "updated_at": "2026-12-17T04:38:11.079516Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
+    },
+    "user_id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-16T04:38:09.426014Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 1,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "440eef71-e72a-4d25-b7a1-130de327ddfb",
+      "username": "sarinalyn",
+      "display_name": "Sarinalyn",
+      "image_url": "https://storage.googleapis.com/fastwork-asset/profile-seller-default.png"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-17T06:16:33.700Z"
+  },
+  {
+    "id": "26d90264-9a67-4fe0-a677-455ab2db07fc",
+    "status": "open",
+    "tag": {
+      "id": "a815a968-f264-4ff0-8713-8a7dc4c4b513",
+      "name": "สื่อออนไลน์",
+      "sort": 1
+    },
+    "type": "part-time",
+    "description": "\n\nพอดีทีมเรากำลังพัฒนาเว็บไซต์รวบรวมประกาศซื้อ-ขาย-เช่าอสังหาฯ ตัวใหม่ (Moniter Asia) เลยอยากหาคนในวงการอสังหาฯ ตัวจริง มาช่วยลองกดใช้งานและคอมเมนต์ฟีดแบคให้หน่อยครับ ว่าใช้งานจริงเป็นยังไง ติดตรงไหน หรืออยากได้ฟีเจอร์อะไรเพิ่มบ้าง เพื่อเอาไปปรับปรุงระบบต่อครับ\nสิ่งที่ต้องทำ (ใช้เวลาประมาณ 15–20 นาที):\n1. กดเข้าลิงก์ทดลองใช้งานเว็บไซต์ (เปิดผ่านคอมหรือมือถือได้เลย ไม่ต้องโหลดแอป)\n2. ลองเล่นฟีเจอร์ต่างๆ เช่น ค้นหาทรัพย์ เช็กข้อมูลประกาศ พร้อม แคปหน้าจอตอนใช้งานส่งมาให้ดูในแชท \n3. กรอกแบบสอบถามประเมินความพึงพอใจ (ขอคอมเมนต์ตามจริง ทั้งข้อดีและจุดที่อยากให้แก้ครับ)\nคุณสมบัติผู้สมัคร (ขอคนในวงการจริงนะครับ):\n* เป็น Real Estate Agent, นายหน้าอิสระ, Broker หรือทำงานในบริษัทอสังหาฯ (ฝ่ายขาย / การตลาด / แอดมิน)\n* สามารถบอกฟีดแบคจากมุมมองคนทำงานจริงได้ (ไม่รับตอบส่งๆ หรือก๊อปปี้ข้อความวางนะครับ)\nรูปแบบงานและค่าตอบแทน:\n* ค่าตอบแทน: [100บาท / ท่าน (ตรวจงานเสร็จโอนให้ทันที)\n* ทำงานออนไลน์ 100% ทำเวลาไหนก็ได้ภายใน 24 ชม. หลังรับลิงก์\n* รับจำนวนจำกัด 30 ท่าน (ครบแล้วปิดรับทันที)\nวิธีสมัคร: ทักแชทมาได้เลยครับ รบกวนส่ง ชื่อบริษัท/เพจ หรือลิงก์ประกาศขาย-เช่าที่เคยลงไว้ มาให้ดูนิดนึงเพื่อยืนยันว่าทำงานสายอสังหาฯ จริง ถ้าผ่านเกณฑ์ผมส่งลิงก์เว็บให้เริ่มงานได้เลยครับ\n",
+    "title": "หานายหน้า / เอเจนซี่อสังหาฯ ทดลองใช้เว็บใหม่ + ให้ Feedback (รับ 30 ท่าน / งานออนไลน์ 15-20 นาที",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-17T04:18:22.253844Z",
+    "updated_at": "2026-12-17T04:18:23.570669Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.19.0-6005994"
+    },
+    "user_id": "ed1d8e35-fea7-44f4-835b-5e305423e7ac",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-16T04:18:22.148163Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2026-12-18",
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-17T06:16:32.353Z"
+  },
+  {
+    "id": "2517eac8-cd06-4abb-849e-1cf4a3ed1410",
+    "status": "open",
+    "tag": {
+      "id": "a815a968-f264-4ff0-8713-8a7dc4c4b513",
+      "name": "สื่อออนไลน์",
+      "sort": 1
+    },
+    "type": "contract",
+    "description": "SOCIAL MEDIA RESPONSIBILITIES\n\n* Create engaging content for Instagram, Facebook and TikTok.\n* Film, create and edit reels, vlogs and lifestyle videos.\n* Shoot and edit product and lifestyle photography.\n* Plan and manage a weekly content calendar.\n* Manage social media posts, stories and engagement.\n* Develop creative marketing campaigns and content ideas.\n* Maintain the brand’s visual identity and aesthetic.\n* Track social media growth and performance.\n\nONLINE SALES RESPONSIBILITIES\n\n* Manage all online sales, orders and customer enquiries.\n* Maintain and update the website, products and inventory availability.\n* Develop and implement strategies to increase online sales.\n* Coordinate order fulfilment and shipping.\n* Create online promotions and marketing campaigns.\n* Identify new online sales opportunities.\n* Track online revenue, website traffic and conversion rates.\n* Prepare weekly sales and performance reports.\n* Take responsibility for the overall growth of the online sales business.",
+    "title": "Social Media & Online Sales Coordinator",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "15000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-17T03:03:26.549329Z",
+    "updated_at": "2026-12-17T03:03:27.671990Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.6.1 Mobile/15E148 Safari/604.1"
+    },
+    "user_id": "a99dd8c6-84f0-437d-a573-0956793c33ec",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-16T03:03:26.496642Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": true,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "a99dd8c6-84f0-437d-a573-0956793c33ec",
+      "username": "melissa888",
+      "display_name": "Melissa G",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/a99dd8c6-84f0-437d-a573-0956793c33ec/profile/73d0d14d-e6a4-4497-8291-8f4558a5a851.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "15000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-17T06:16:31.177Z"
+  },
+  {
     "id": "e35afe81-c729-4245-8260-4518c00af6aa",
     "status": "open",
     "tag": {
