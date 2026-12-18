@@ -1,5 +1,103 @@
 [
   {
+    "id": "25acb4bc-f9f8-4b28-afea-214dbfe51bea",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "💼 หน้าที่ความรับผิดชอบ\n- ดูแลและต้อนรับสมาชิกใหม่ใน Discord พร้อม���ระตุ้นให้เริ่มเรียนคอร์ส\n- วางแผนกิจกรรมและสร้าง Engagement ใน Community เช่น Challenge, Quiz, Live Talk, AMA\n- ดูแลบรรยากาศใน Community และช่วยตอบคำถามเบื้องต้น\n- เก็บ Feedback และ Insight ของสมาชิก เพื่อนำไปพัฒนาประสบการณ์การเรียน\n- ติดตามข้อมูลการ Active และการกลับมาเรียน เพื่อช่วยเพิ่ม Engagement & Retention\n✨ คุณสมบัติ\n- จบปริญญาตรีทุกสาขา และมีประสบการณ์ทำงาน 1 ปีขึ้นไป\n- ใช้ Discord ได้คล่อง และเคยดูแล Online Community มาก่อน\n- สนใจ Tech / AI และชอบเรียนรู้เครื่องมือใหม่ๆ\n- สื่อสารและเขียนได้ดี ชอบชวนคุย เชื่อมคน และสร้าง Community\n- คิดเป็นระบบและใช้ Data มาช่วยวิเคราะห์พฤติกรรมสมาชิก\n- สามารถทำงานในรูปแบบ Freelance ประจำ 5 วัน/สัปดาห์ ได้หรือไม่? เวลาทำงานเป็น Shift 10.00–18.00 น. หรือ 12.00–20.00 น. และหยุด 2 วัน/สัปดาห์ โดยวันหยุดอาจไม่ตรงกับเสาร์–อาทิตย์\n- มี Notebook / Laptop ส่วนตัวสำหรับทำงาน",
+    "title": "Community Building (Tech) | Freelance",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "8000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-18T10:09:15.193956Z",
+    "updated_at": "2026-12-18T10:09:16.344491Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "dc4ca6ba-5365-4301-8fb5-e92540b5f35e",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-17T10:09:15.119258Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 1,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "dc4ca6ba-5365-4301-8fb5-e92540b5f35e",
+      "username": "i6kbsbzz",
+      "display_name": "Futuraskill",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/dc4ca6ba-5365-4301-8fb5-e92540b5f35e/profile/2da21a1e-2220-4989-a345-55749c5bbb80.jfif"
+    },
+    "freelance_offers": null,
+    "budget_2": "8000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-18T13:45:08.889Z"
+  },
+  {
+    "id": "700147d3-a3b6-48b7-9400-5b89f8f9a996",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "อยากให้สร้างระบบการรายงานการทำงานของเซลล์  ผ่านไลน์ OA. แล้วให้ AI สรุปเป็นรายวันเพื่อแก้ปัญหาให้ตรงจุด",
+    "title": "ช่วยทำระบบไลน์AI ในการสรุปรายงานการทำงานของเซลล์",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "10000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-18T08:24:51.002933Z",
+    "updated_at": "2026-12-18T08:24:52.361641Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS26.5;iPhone;11.19.0-6005994"
+    },
+    "user_id": "b4e19ee1-dc98-4338-860a-e89acf60cd77",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-17T08:24:50.947700Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 22,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "b4e19ee1-dc98-4338-860a-e89acf60cd77",
+      "username": "fm84pytq",
+      "display_name": "love",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "10000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-18T13:45:07.673Z"
+  },
+  {
     "id": "24846a96-de47-41c3-8874-e9585ae094e9",
     "status": "open",
     "tag": {
@@ -146,54 +244,5 @@
       "พัฒนาเว็บไซต์"
     ],
     "matchedAt": "2026-12-17T18:25:16.928Z"
-  },
-  {
-    "id": "a3f26bf4-4272-4bd9-a133-f8f71f1a86a4",
-    "status": "open",
-    "tag": {
-      "id": "15dcbf80-836a-475c-bda2-7505c565ce29",
-      "name": "งานสอน",
-      "sort": 12
-    },
-    "type": "freelance",
-    "description": "หาติวเตอร์สอน เขียนโปรแกรมระดับม.ปลาย / สอบ midterm ค่ะ\n\nขอคนสะดวกพรุ่งนี้ตอนเย็น หรือ วันอาทิตย์ตอนเย็นนะคะ 🙏🏻",
-    "title": "หาติวเตอร์สอน เขียนโปรแกรมระดับม.ปลาย / สอบ midterm ค่ะ",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-17T12:51:07.781245Z",
-    "updated_at": "2026-12-17T12:51:09.774499Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS18.0;iPhone;11.20.0-6005996"
-    },
-    "user_id": "4970f98a-5342-4659-8ee1-cd6a6b36e2f6",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-16T12:51:07.703051Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": "2026-12-20",
-    "freelance_offers_count": 1,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-17T13:13:26.493Z"
   }
 ]
