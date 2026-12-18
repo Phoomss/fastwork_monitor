@@ -1,3 +1,5 @@
 [
-  "[2026-12-18T18:24:36.148Z] Checking Fastwork for new job posts..."
+  "[2026-12-18T22:13:38.201Z] Checking Fastwork for new job posts...",
+  "[2026-12-18T22:13:38.200Z] Auto-cleanup: Removed 29 seen job tracking IDs older than 1 day(s).",
+  "[2026-12-18T22:13:38.197Z] Auto-cleanup: Removed 1 matched jobs older than 1 day(s)."
 ]
