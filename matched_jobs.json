@@ -1,100 +1,51 @@
 [
   {
-    "id": "25acb4bc-f9f8-4b28-afea-214dbfe51bea",
+    "id": "0e46a1c6-2d2c-4fbc-a67b-2118d936e976",
     "status": "open",
     "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การตลาด",
+      "sort": 4
     },
     "type": "freelance",
-    "description": "💼 หน้าที่ความรับผิดชอบ\n- ดูแลและต้อนรับสมาชิกใหม่ใน Discord พร้อม���ระตุ้นให้เริ่มเรียนคอร์ส\n- วางแผนกิจกรรมและสร้าง Engagement ใน Community เช่น Challenge, Quiz, Live Talk, AMA\n- ดูแลบรรยากาศใน Community และช่วยตอบคำถามเบื้องต้น\n- เก็บ Feedback และ Insight ของสมาชิก เพื่อนำไปพัฒนาประสบการณ์การเรียน\n- ติดตามข้อมูลการ Active และการกลับมาเรียน เพื่อช่วยเพิ่ม Engagement & Retention\n✨ คุณสมบัติ\n- จบปริญญาตรีทุกสาขา และมีประสบการณ์ทำงาน 1 ปีขึ้นไป\n- ใช้ Discord ได้คล่อง และเคยดูแล Online Community มาก่อน\n- สนใจ Tech / AI และชอบเรียนรู้เครื่องมือใหม่ๆ\n- สื่อสารและเขียนได้ดี ชอบชวนคุย เชื่อมคน และสร้าง Community\n- คิดเป็นระบบและใช้ Data มาช่วยวิเคราะห์พฤติกรรมสมาชิก\n- สามารถทำงานในรูปแบบ Freelance ประจำ 5 วัน/สัปดาห์ ได้หรือไม่? เวลาทำงานเป็น Shift 10.00–18.00 น. หรือ 12.00–20.00 น. และหยุด 2 วัน/สัปดาห์ โดยวันหยุดอาจไม่ตรงกับเสาร์–อาทิตย์\n- มี Notebook / Laptop ส่วนตัวสำหรับทำงาน",
-    "title": "Community Building (Tech) | Freelance",
+    "description": "ประกาศหา บริษัทหรือทีม ทำการตลาดสำหรับธุรกิจด้าน พัฒนาเว็บไซต์/ให้เช่าเว็บไซต์ขายของออนไลน์ (ธุรกิจถูกกฎหมาย 100%)\n\n# รายละเอียด \n- ธุรกิจเปิดบริการมาแล้ว 2 ปี 9 เดือน และจดทะเบียนพาณิชย์แล้ว\n- ต้องการ Scale Up ธุรกิจ ไม่ว่าจะการ วางแผนตลาด / ทำคอนเทนต์ / สื่อออนไลน์ / ยิง Ads / จ้างอินฟลู และ อื่นๆ\n- เดิมทีเคยแค่จ้างสตรีมเมอร์ใน YT อย่างเดียวเลยครับ ยังไม่เคยยิง Ads / ไม่เคยทำสื่อคอนเทนต์ / ไม่เคยทำอะไรอย่างอื่นเลยครับ\n- กลุ่มลูกค้าหลักคือคนที่เปิดร้านเติมเกม ไ���เทมเกม ไอดีเกม สินค้าเกี่ยวกับเกมออนไลน์ แอปพรีเมียม แอปสตรีมมิ่ง และสินค้าดิจิทัลอื่นๆ\n- กลุ่มลูกค้ารองคือคนที่ขายของออนไลน์ทั่วไป ขายสินค้าต่างๆ แล้วอยากมีเว็บไซต์ก็สามารถเช่าหรือสั่งทำเว็บไซต์ใหม่ได้\n- กลุ่มอายุลูกค้าตั้งแต่ 17-30 ปี\n- ราคาบริการมีตั้งแต่ 2xx-1x,xxx บาท ทั้งรายเดือนและตลอดชีพ\n- ธุรกิจมีช่องทางติดต่อผ่าน Page Facebook / Line / Discord\n- ลูกค้าสามารถเช่าเว็บไซต์ได้อัตโนมัติผ่านเว็บไซต์ของธุรกิจ ส่วนสั่งทำต้องติดต่อกับทีมงาน\n- ขอบริษัทหรือทีมที่สามารถออกใบเสนอราคาและใบเสร็จรับเงินได้ มีตัวตนจริง ถ้ามีสื่อโซเชียลผลงานของบริษัทหรือทีมเองให้ดูด้วยจะดีมากครับ\n\n# หมายเหตุ\nหามาหลายเจ้าแล้วครับ ยังไม่เจอเจ้าไหนที่รับทำ ส่วนใหญ่บอกว่าธุรกิจผมไม่ตรงสายที่รับทำ ไม่ถนัดแนวนี้ ไม่เคยทำแนวนี้กลัวว่างานจะออกมาไม่ดี",
+    "title": "บริษัทหรือทีม ทำการตลาดสำหรับธุรกิจด้าน พัฒนาเว็บไซต์/ให้เช่าเว็บไซต์ขายของออนไลน์ (ธุรกิจถูกกฎหมาย 100%)",
     "is_owner": false,
     "source": "jobboard_web",
     "files": [],
     "kind": "standard",
-    "budget": "8000",
+    "budget": "0",
     "is_anonymous": false,
-    "inserted_at": "2026-12-18T10:09:15.193956Z",
-    "updated_at": "2026-12-18T10:09:16.344491Z",
+    "inserted_at": "2026-12-19T16:18:12.472714Z",
+    "updated_at": "2026-12-19T16:18:14.226534Z",
+    "user_id": "baee8ec4-7020-4706-8a5b-7f255783b342",
+    "already_offered": false,
     "brief_url": null,
+    "business_type": null,
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-18T16:18:12.450991Z",
+    "freelance_offers_count": 0,
+    "is_fastwork_pick": false,
+    "is_official": false,
     "processed_user_agent": {
       "isMobile": false,
       "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
     },
-    "user_id": "dc4ca6ba-5365-4301-8fb5-e92540b5f35e",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-17T10:09:15.119258Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 1,
-    "is_official": false,
     "require_english_speaker": false,
-    "usage_type": "business",
+    "usage_type": "personal",
     "user_profile": {
-      "id": "dc4ca6ba-5365-4301-8fb5-e92540b5f35e",
-      "username": "i6kbsbzz",
-      "display_name": "Futuraskill",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/dc4ca6ba-5365-4301-8fb5-e92540b5f35e/profile/2da21a1e-2220-4989-a345-55749c5bbb80.jfif"
+      "id": "baee8ec4-7020-4706-8a5b-7f255783b342",
+      "username": "sprite_dkx",
+      "display_name": "sprite_dkx",
+      "image_url": "https://storage.googleapis.com/fastwork-static/63104350-78ba-44c7-ae2d-0f58ea8aebab.jpg"
     },
     "freelance_offers": null,
-    "budget_2": "8000",
+    "budget_2": null,
     "matchedCategories": [
       "พัฒนาเว็บไซต์"
     ],
-    "matchedAt": "2026-12-18T13:45:08.889Z"
-  },
-  {
-    "id": "700147d3-a3b6-48b7-9400-5b89f8f9a996",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "อยากให้สร้างระบบการรายงานการทำงานของเซลล์  ผ่านไลน์ OA. แล้วให้ AI สรุปเป็นรายวันเพื่อแก้ปัญหาให้ตรงจุด",
-    "title": "ช่วยทำระบบไลน์AI ในการสรุปรายงานการทำงานของเซลล์",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "10000",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-18T08:24:51.002933Z",
-    "updated_at": "2026-12-18T08:24:52.361641Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.5;iPhone;11.19.0-6005994"
-    },
-    "user_id": "b4e19ee1-dc98-4338-860a-e89acf60cd77",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-17T08:24:50.947700Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 22,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "b4e19ee1-dc98-4338-860a-e89acf60cd77",
-      "username": "fm84pytq",
-      "display_name": "love",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "10000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-18T13:45:07.673Z"
+    "matchedAt": "2026-12-19T17:12:43.459Z"
   }
 ]
