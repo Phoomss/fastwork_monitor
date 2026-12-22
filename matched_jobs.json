@@ -1,5 +1,153 @@
 [
   {
+    "id": "e3878a69-3853-4226-936c-07052f587205",
+    "status": "open",
+    "tag": {
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การตลาด",
+      "sort": 4
+    },
+    "type": "full-time",
+    "description": "1.วิเคราะห์และวางแผนงานทางการตลาด\n2.สามารถสื่อสารและประสานงานกับทีมต่างๆ\n3.โฆษณาการขาย\n4.เขียนเว็บไซต์ได้\n5.มีความรู้เรื่องเครื่องมือและแพลตฟอร์มโซเชียลมีเดีย",
+    "title": "Digital Marketing",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-22T06:22:17.047699Z",
+    "updated_at": "2026-12-22T06:22:18.763720Z",
+    "user_id": "d1a6e26e-d562-4f81-b774-f249d03ccb36",
+    "already_offered": false,
+    "brief_url": "https://www.facebook.com/MediumRareCNX/?locale=th_TH",
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-21T06:22:16.997762Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "d1a6e26e-d562-4f81-b774-f249d03ccb36",
+      "username": "otn8910m",
+      "display_name": "อัญชลี",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-22T07:57:01.074Z"
+  },
+  {
+    "id": "e1c60350-34ff-4b54-b361-72ad614efd0f",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "หานักพัฒนาแอป iPhone ครับ 📱\nอยากทำแอปซื้อขายเสื้อผ้ามือสอง ���ริ่มจากกลุ่มนักเรียนโรงเรียนนานาชาติ\nฟีเจอร์เวอร์ชันแรก:\n• สมัครสมาชิกและยืนยันตัวด้วยอีเมลโรงเรียน\n• ลงขายสินค้าพร้อมรูปและราคา\n• ค้นหาและดูสินค้า\n• แชทระหว่างผู้ซื้อและผู้ขาย\n• รายงาน/บล็อกผู้ใช้\n• หน้าแอดมิน\n(ยังไม่มีระบบชำระเงิน แต่อาจเพิ่มในอนาคต)\nผู้ใช้อาจมีอายุต่ำกว่า 18 ปี จึงให้ความสำคัญกับความปลอดภัยและข้อมูลส่วนตัว\nรบกวนแจ้ง:\n1. ผลงานแอปที่เคยทำ\n2. ราคารวมและระยะเวลา\n3. รวมการขึ้น App Store และ Source Code ไหม\n4. ค่าใช้จ่ายรายเดือนและระยะเวลาแก้บั๊กฟรี\nสนใจทักมาได้เลยครับ 🙏",
+    "title": "App Developer",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-22T05:55:51.778408Z",
+    "updated_at": "2026-12-22T05:55:53.232971Z",
+    "user_id": "93bcefd5-d3e9-442c-bdbf-6b6ed7a1b6c8",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-21T05:55:51.727911Z",
+    "freelance_offers_count": 7,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS26.6.2;iPad;11.20.0-6005996"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์",
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-22T07:56:59.763Z"
+  },
+  {
+    "id": "e106afba-35ec-4f85-83c0-8c933a919d27",
+    "status": "open",
+    "tag": {
+      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
+      "name": "กราฟิกดีไซน์",
+      "sort": 7
+    },
+    "type": "freelance",
+    "description": "โปรแกรม Figma มีลิ้งค์ให้เข้า\nออกแบบตามแบบที่มอบให้\nส่งมอบภายใน 22/12/69 เวลา22:50 หากการออกแบบสวยหรือมีแนวคิดออกแบบมากกว่านั้นเพิ่มติ๊บให้ค่ะ",
+    "title": "ทำโปรแกรม Figma ส่งภายใน วันนี้วันที่21 เวลา22:50 มีแบบให้ดูพร้อมโพโตไทบ์ ทำงานดีมีติ้บให้ค่ะ",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "200",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-22T05:02:42.734377Z",
+    "updated_at": "2026-12-22T05:02:44.417168Z",
+    "user_id": "0b9d017f-4e69-4a15-bfde-e166ef3268c3",
+    "already_offered": false,
+    "brief_url": "https://www.figma.com/design/ta8juWzIN5d9t7YLYBVatk/%E0%B8%AA%E0%B8%B8%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B9%8C-%E0%B8%A8%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%A1-18-3-12-%E0%B8%87%E0%B8%B2%E0%B8%99-Figma?node-id=0-1&t=L8y7W2ptZrcNW722-1",
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2026-12-22",
+    "expired_at": "2027-01-21T05:02:42.616977Z",
+    "freelance_offers_count": 3,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS26.6.1;iPhone;11.20.0-6005996"
+    },
+    "require_english_speaker": true,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "200",
+    "matchedCategories": [
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2026-12-22T07:56:58.159Z"
+  },
+  {
     "id": "405e5e3c-ed99-4b5f-ae7b-3a0e86b58aad",
     "status": "open",
     "tag": {
