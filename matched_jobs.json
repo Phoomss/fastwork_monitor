@@ -147,54 +147,5 @@
       "พัฒนาแอปพลิเคชัน"
     ],
     "matchedAt": "2026-12-21T09:42:32.995Z"
-  },
-  {
-    "id": "fee40a0a-f9b4-4458-9951-c2c1004eb84f",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "หา Freelance Shopify Developer สำหรับดูแลและพัฒนาเว็บไซต์ (แ���รนด์เสื้อผ้า Luxury)ระยะยาว (Shopify / Theme Avante)\n\nคุณสมบัติ:\n- มีประสบการณ์ด้าน Shopify โดยตรง\n- สามารถแก้ไข Theme, Liquid, HTML, CSS และ JavaScript\n- สามารถแก้ไขปัญหา ดูแล และพัฒนาเว็บไซต์ที่มีอยู่แล้วได้\n- เข้าใจ Responsive Design ทั้ง Desktop และ Mobile\n- ทำงานละเอียด รอบคอบ มีระเบียบ และตรวจสอบงานก่อนส่ง\n- มีความรับผิดชอบ ตรงต่อเวลา และสื่อสารความคืบหน้าของงานได้ดี\n- สามารถวิเคราะห์ปัญหาและเสนอแนวทางแก้ไขได้\n- สามารถเข้ามาบรีฟงานที่สตูดิโอได้เป็นครั้งคราว (สตูดิโออยู่สิรินธร) หลังจากนั้น WFH ได้\n- สามารถรับงานต่อเนื่องในระยะยาว\n\nรบกวนขอรายละเอีย���🙏🏻🙏🏻\n1. ชื่อ / ช่องทางติดต่อ\n2. Profile / Portfolio\n3. ประสบการณ์ด้าน Shopify\n4. รีวิวจากลูกค้า\n5. เรทราคา\n6. ความพร้อมในการเริ่มงานและรับงานต่อเนื่อง\n7. ความสะดวกในการเข้ามาบรีฟงานที่สตูดิโอ\n\n**เว็บไซต์เรามีอยู่แล้ว ไม่ได้ต้องการทำเว็บใหม่ แต่ต้องการคนที่สามารถแก้ไข ปรับปรุง และดูแลเว็บไซต์ของเราได้เรื่อย ๆ โดยเว็บไซต์เราใช้ระบบ Shopify เพราะฉะนั้นต้องหาคนที่มีความเชี่ยวชาญด้าน Shopify โดยเฉพาะค่ะ",
-    "title": "หา Freelance Web developer (WFH)",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-20T18:59:41.797324Z",
-    "updated_at": "2026-12-20T18:59:43.820382Z",
-    "user_id": "a1223aed-f04a-43bd-b006-d4a2ba1a320a",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-19T18:59:41.732404Z",
-    "freelance_offers_count": 0,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "a1223aed-f04a-43bd-b006-d4a2ba1a320a",
-      "username": "kindasavemytears",
-      "display_name": "kinda",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/a1223aed-f04a-43bd-b006-d4a2ba1a320a/profile/e54cd304-579e-41c2-880b-3130d1376ac6.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-20T20:45:00.524Z"
   }
 ]
