@@ -1,5 +1,104 @@
 [
   {
+    "id": "d8e93027-c255-48f6-a32f-12a0c0bbd176",
+    "status": "open",
+    "tag": {
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การตลาด",
+      "sort": 4
+    },
+    "type": "freelance",
+    "description": "สวัสดีครับ ผมชื่อ Kirill ทำธุรกิจออกแบบและพัฒนาเว็บไซต์ กำลังมองหาผู้ช่วยที่สามารถสื่อสารภาษาไทยและภาษาอังกฤษได้ดี เพื่อร่วมงานในระยะยาว\n\nลักษณะงาน\n• โทรติดต่อโรงแรม ร้านอาหาร ร้านนวด และธุรกิจอื่น ๆ ตามรายชื่อที่จัดเตรียมให้\n• แนะนำบริการออกแบบเว็บไซต์ของเราเบื้องต้น\n• ขออนุญาตส่งรายละเอียดและตัวอย่างเว็บไซต์เพิ่มเติมให้กับธุรกิจที่สนใจ\n• รายงานผลการโทรเป็นภาษาอังกฤษสั้น ๆ\n\nไม่จำเป็นต้องปิดการขาย เพียงแค่ทางธุรกิจตกลงให้เราส่งข้อความแนะนำบริการเพิ่มเติม และให้ช่องทางติดต่อที่ถูกต้อง ก็ถือว่าเป็นสายที่สำเร็จ\n\nค่าตอบแทนและโอกาสในการเติบโต\n• เริ่มต้น 200 บาทต่อสายที่สำเร็จ\n• ขั้นต่ำ 1 ���าย และสูงสุด 3 สายที่สำเร็จต่อวันทำงาน\n• เพิ่มค่าตอบแทน 5% จากอัตราปัจจุบันอย่างถาวรทุก ๆ 10 สายที่สำเร็จ\n• อัตราสูงสุด 400 บาทต่อสาย\n• มีโอกาสสร้างรายได้สูงสุด 1,200 บาทต่อวัน\n• ค่าตอบแทนคิดตามจำนวนสายที่สำเร็จเท่านั้น\n\nคุณสมบัติ\n• พูดภาษาไทยได้คล่อง\n• สามารถสื่อสารภาษาอังกฤษได้ดี\n• มีทักษะการเจรจาและมนุษยสัมพันธ์ดี\n• มีความรับผิดชอบ ซื่อสัตย์ และเป็นมืออาชีพ\n• ยินดีรับนักศึกษาและผู้ที่ต้องการหารายได้เสริม\n• ไม่จำเป็นต้องมีประสบการณ์ด้านการขาย\n\nข้อดีของงาน\n• ทำงานจากที่ไหนก็ได้ในประเทศไทย\n• เวลาทำงานยืดหยุ่น\n• มีโอกาสร่วมงานระยะยาว\n• มีระบบเพิ่มค่าตอบแทนตามผลงานที่ชัดเจน\n\nหากสนใจ กรุณาแนะนำตัวเป็นภาษาอังกฤษสั้น ๆ พร้อมแจ้งประสบการณ์และเวลาที่สะดวกในการทำงาน\n\nขอบคุณครับ",
+    "title": "ผู้ช่วยโทรติดต่อลูกค้า (ไทย–อังกฤษ) ทำงานที่บ้าน รายได้ 200–400 บาทต่อสายที่สำเร็จ",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-22T12:53:12.013931Z",
+    "updated_at": "2026-12-22T12:53:13.085566Z",
+    "user_id": "a95c44f8-220f-404c-9c1e-0945df917343",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-21T12:53:11.969473Z",
+    "freelance_offers_count": 6,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "a95c44f8-220f-404c-9c1e-0945df917343",
+      "username": "f1t47ebf",
+      "display_name": "f1t47ebf",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์",
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2026-12-22T15:29:03.919Z"
+  },
+  {
+    "id": "354d592f-959c-47c1-ac5e-083f55002622",
+    "status": "open",
+    "tag": {
+      "id": "2a0001e2-d5d9-4fb8-92da-f4a805c47044",
+      "name": "ไอทีโซลูชั่น",
+      "sort": 18
+    },
+    "type": "freelance",
+    "description": "ตามหาSoftware engineer /Computer engineerมาช่วยสร้าง พัฒนาApplication \nต้องการคุยรายละเอียด และเห็นพอร์ตการทำงานก่อน\n\n",
+    "title": "หา Software engineer UI UX มาพัฒนาApplication",
+    "is_owner": false,
+    "source": "jobboard_web_home_nav-bar",
+    "files": [],
+    "kind": "enterprise",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-22T11:56:35.735422Z",
+    "updated_at": "2026-12-22T11:56:37.459213Z",
+    "user_id": "73f4be8c-0f1c-4855-843d-5e51342e3257",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": null,
+    "expired_at": "2027-01-21T11:56:35.689415Z",
+    "freelance_offers_count": 1,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "73f4be8c-0f1c-4855-843d-5e51342e3257",
+      "username": "tawtaw",
+      "display_name": "tawtaw",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/73f4be8c-0f1c-4855-843d-5e51342e3257/profile/13ce6e86-f9dc-4388-8587-53421e6801a2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2026-12-22T15:29:02.670Z"
+  },
+  {
     "id": "e3878a69-3853-4226-936c-07052f587205",
     "status": "open",
     "tag": {
@@ -146,154 +245,5 @@
       "ออกแบบ UX UI"
     ],
     "matchedAt": "2026-12-22T07:56:58.159Z"
-  },
-  {
-    "id": "405e5e3c-ed99-4b5f-ae7b-3a0e86b58aad",
-    "status": "open",
-    "tag": {
-      "id": "0a0700fa-fd6f-4aee-a78d-13d6ec54c9dd",
-      "name": "แปลภาษา",
-      "sort": 10
-    },
-    "type": "freelance",
-    "description": "หาคนแก้โปรแกรมครับ\n\nแปลนิยาย\n\n-คำไม่ค่อยแม่น\n\n-คำอ่านผิดแปลเพี้ยน\n\n-แปลช้า (3.5 Flash-Lite)\n\nต้องการ\n\n*แปลไม่เพี้ยน \n*แปลตรงบริบท \n*ขัดเกลาสำนวน \n*แปลทีละเยอะๆ \n*แปลไว\n*จำคำศัพท์\nอื่นๆครอบคลุม",
-    "title": "หาคนเขียนโปรแกรมแปลภาษา,นิยาย",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "700",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-21T07:31:31.230744Z",
-    "updated_at": "2026-12-21T07:31:33.204914Z",
-    "user_id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2026-12-29",
-    "expired_at": "2027-01-20T07:31:31.205845Z",
-    "freelance_offers_count": 7,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Android17;SM-S938B;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-      "username": "supawit.14",
-      "display_name": "supawitma.14",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "700",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-21T09:42:35.284Z"
-  },
-  {
-    "id": "e605d08e-d903-41a7-898e-2146d65ccc39",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "หาคนแก้โปรแกรมครับ\n\nแปลนิยาย\n\n-คำไม่ค่อยแม่น\n\n-คำอ่านผิดแปลเพี้ยน\n\n-แปลช้า (3.5 Flash-Lite)\n\nต้องการ\n\n*แปลไม่เพี้ยน \n*แปลตรงบริบท \n*ขัดเกลาสำนวน \n*แปลทีละเยอะๆ \n*แปลไว\n*จำคำศัพท์\nอื่นๆครอบคลุม",
-    "title": "หาคนเขียนโปรแกรม แปลภาษา,นิยาย",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "600",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-21T07:26:06.360658Z",
-    "updated_at": "2026-12-21T07:26:08.337388Z",
-    "user_id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2027-01-01",
-    "expired_at": "2027-01-20T07:26:06.339917Z",
-    "freelance_offers_count": 2,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Android17;SM-S938B;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-      "username": "supawit.14",
-      "display_name": "supawitma.14",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "600",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-21T09:42:34.160Z"
-  },
-  {
-    "id": "0b408238-7f18-4600-bfac-c0b1059f6d30",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "หาคนแก้โปรแกรมครับ\n\nแปลนิยาย\n\n-คำไม่ค่อยแม่น\n\n-คำอ่านผิดแปลเพี้ยน\n\n-แปลช้า (3.5 Flash-Lite)\n\nต้องการ\n\n*แปลไม่เพี้ยน \n*แปลตรงบริบท \n*ขัดเกลาสำนวน \n*แปลทีละเยอะๆ \n*แปลไว\n*จำคำศัพท์\nอื่นๆครอบคลุม",
-    "title": "หาคนแก้,หรือเขียนโปรแกรมแป���ภาษานิยาย ",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "500",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-21T07:24:55.788459Z",
-    "updated_at": "2026-12-21T07:24:57.042712Z",
-    "user_id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2026-12-25",
-    "expired_at": "2027-01-20T07:24:55.770131Z",
-    "freelance_offers_count": 2,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Android17;SM-S938B;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "a6a7e7b7-aa7b-405d-a1e6-5899a940e5e4",
-      "username": "supawit.14",
-      "display_name": "supawitma.14",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "500",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-21T09:42:32.995Z"
   }
 ]
