@@ -1,5 +1,202 @@
 [
   {
+    "id": "0ab99799-79da-418e-a98d-e51ae9920b92",
+    "status": "open",
+    "tag": {
+      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
+      "name": "กราฟิกดีไซน์",
+      "sort": 7
+    },
+    "type": "part-time",
+    "description": "We're a small, senior marketing agency looking for a Bangkok-based coordinator who notices what other people miss.\n\nThis starts hourly and can grow into a full-time role — we'd rather prove fit with real work than guess from interviews.\n\nNot a social-media/admin role. You'll elevate client websites and emails, check work before it goes live, and catch what makes something polished instead of almost-right: a title in the wrong case, misaligned text, spacing slightly off.\n\nWhat you'll do:\n- Review websites, landing pages and emails before launch (alignment, spacing, capitalization, consistency, broken links, mobile)\n- Improve look and feel: layout, imagery, hierarchy, polish\n- Build/edit assets in Canva/Figma and email/website platforms\n- Use AI tools (ChatGPT/Claude and new tools) to work faster — and know when not to: sometimes doing it yourself is faster, so you need real design skills, not just prompting\n- Keep files, links and versions organized\n\nRight for this if:\n- Keen visual sense and taste; you can tell when something looks off and explain why\n- Super detail-oriented; small inconsistencies bother you. Tech-fluent, unafraid of new/AI tools\n- 2+ years of experience in graphic design / marketing\n- Bangkok area (mostly remote, occasional in-person)\n- Written English strong enough to catch typos and awkward phrasing\n\nA portfolio is required — it doesn't need to be big, but we need to see your eye in real work.\n\nHow to apply — include all four:\n1. Three websites or emails you think are really good. Link each; 2–3 sentences each on what makes it good.\n2. Your portfolio / anything you've created that you're proud of (links or files). Required.\n3. Tools you use now + one new tool you taught yourself recently.\n4. Expected hourly rate, availability (hrs/week), confirmation you're Bangkok-based.\n\nApplications without the three examples in #1 won't be reviewed. Shortlisted candidates do a short paid trial task first.",
+    "title": "Marketing & Graphic Design Coordinator (Bangkok, mostly remote, contract-to-hire)",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "400",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-23T11:33:38.994155Z",
+    "updated_at": "2026-12-23T11:33:40.761133Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "708742a1-d4df-49b7-84ee-50fd27bb6167",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T11:33:38.949051Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": true,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม���ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "400",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์",
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2026-12-23T14:30:43.362Z"
+  },
+  {
+    "id": "f63a6a59-cc45-45da-a401-13bafca94bb3",
+    "status": "open",
+    "tag": {
+      "id": "2a0001e2-d5d9-4fb8-92da-f4a805c47044",
+      "name": "ไอทีโซลูชั่น",
+      "sort": 18
+    },
+    "type": "part-time",
+    "description": "เกี่ยวกับเรา\nสร้างเอไอพัฒนาระบบ AI สำหรับบริษัทไทย ทั้งผลิตภัณฑ์ของเราเองและระบบที่ติดตั้งให้ลูกค้า ซึ่งต้องดูแลข้อมูลสำคัญของลูกค้าให้ปลอดภัย\n\nหน้าที่\n- ตรวจการตั้งค่าความปลอดภัยของเซิร์ฟเวอร์ (Linux, Docker) และเ���รือข่าย\n- สแกนช่องโหว่ของเว็บแอปและระบบ แล้วช่วยแก้ไข\n- ติดตาม log และการแจ้งเตือนความปลอดภัย\n- ตรวจระบบที่ติดตั้งให้ลูกค้า (การสำรองข้อมูล การเข้าถึง การเข้ารหัส)\n- เขียนเอกสารนโยบายและขั้นตอนด้านความปลอดภัย และ PDPA\n\nคุณสมบัติ\n- กำลังศึกษาหรือเพิ่งจบสาย Cybersecurity / วิทยาการคอมพิวเตอร์ / วิศวกรรมคอมพิวเตอร์ / IT หรือสาขาที่เกี่ยวข้อง\n- เข้าใจพื้นฐาน Linux และเครือข่าย\n- เขียนสคริปต์ Python หรือ Bash ได้\n- ภาษาอังกฤษ: ต้องสื่อสารภาษาอังกฤษได้ดี ทั้งพูดและเขียน งานนี้ใช้ภาษาอังกฤษทุกวัน ทั้งการประชุม เอกสาร และการสื่อสารในทีม ต้องใช้ภาษาอังกฤษในการทำงานได้ (working proficiency) ระดับ B2 ขึ้นไป (เทียบเท่า TOEIC 750+, IELTS 6.0+ หรือ TOEFL iBT 72+) ไม่จำเป็นต้องมีใบคะแนน แต่จะสัมภาษณ์เป็นภาษาอังกฤษ\n- พาร์ทไทม์ประมาณ 20 ชั่วโมง/สัปดาห์ หรือ สหกิจศึกษาเต็มเวลาตามรอบของมหาวิทยาลัย และเข้ามาทำงานที่กรุงเทพฯ 1 วัน/สัปดาห์ (เลือกวันได้ จันทร์–อาทิตย์ ตามที่สะดวก)\n- ข้อดี: CTF, ใบรับรองด้านความปลอดภัย, เครื่องมือ SOC/SIEM, OWASP Top 10, ISO 27001\n\nสวัสดิการ\n- ค่าตอบแทน ฿60–75/ชั่วโมง ตามผลสัมภาษณ์\n- ได้ทำงานจริงกับระบบที่ลูกค้าใช้งาน\n- เวลาทำงานยืดหยุ่น ทำงานทางไกลวันอื่น ๆ\n- หนังสือรับรองการทำงาน\n\nวิธีสมัคร\nส่งข้อเสนอผ่าน Fastwork แนบลิงก์ผลงาน แจ้งว่าสมัครแบบพาร์ทไทม์หรือสหกิจศึกษา พร้อมช่วงวันที่ทำงานได้ และตอบคำถามนี้เป็นภาษาอังกฤษ: What is your favourite project, and what did you do on it specifically?\n\nIn English: part-time (about 20 h/week) or co-op, hybrid in Bangkok (1 day a week in person), ฿60–75/hour. Server hardening, vulnerability scans, log monitoring and security policies. Good English communication required (about B2). Apply with a proposal answering the question above.",
+    "title": "นักศึกษาฝึกงาน Cybersecurity (พาร์ทไทม์ หรือ สหกิจศึกษา) / Cybersecurity Intern",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-23T11:11:17.381108Z",
+    "updated_at": "2026-12-23T11:11:18.416726Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36"
+    },
+    "user_id": "7a20f8f1-82b8-41a1-af1e-e8df60b755a7",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T11:11:17.323834Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": true,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "7a20f8f1-82b8-41a1-af1e-e8df60b755a7",
+      "username": "saangai",
+      "display_name": "Saang AI",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-23T14:30:42.219Z"
+  },
+  {
+    "id": "f30abfb1-88da-4a94-b331-7d3398042152",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "ต้องการคนที่มาช่วยสร้างระบบ ERP โดยใช้ ai เขียนครบวงจร \n\nต้องทํา ระบบของทุกแผนก\n- Admin\n- Operation\n- accounting\n- sale\n\nอยากได้คนที่เคยทํามาก่อนเก็บ requirement ได้ดีและชัดเจน ทำงานเสร็จและจบจริง สามารถแนะนําและคิดแทนได้",
+    "title": "หาคนทําระบบ ERP บริษัท รับเมหาก่อสร้าง",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "enterprise",
+    "budget": "5000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-23T10:34:39.961120Z",
+    "updated_at": "2026-12-23T10:34:42.595917Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS26.6.2;iPhone;11.20.0-6005996"
+    },
+    "user_id": "a04712a4-f132-4852-8fcd-a7df81ad8e45",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T10:34:39.910047Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 3,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "a04712a4-f132-4852-8fcd-a7df81ad8e45",
+      "username": "sethapongd",
+      "display_name": "Sethapong Dumrongrat",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/a04712a4-f132-4852-8fcd-a7df81ad8e45/profile/a857ecf8-9898-48d1-ac37-20e0dd2f2cb5.jpeg"
+    },
+    "freelance_offers": null,
+    "budget_2": "5000",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-23T14:30:40.991Z"
+  },
+  {
+    "id": "fc6fcdff-757a-4a1f-aa35-1e01625d54ff",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": " หาคนทำระบบ Crm หลังบ้านเกี่ยวกับงานอสังหา ทำระบบที่สามารถใช้เชื่อมต่อแจ้งเตือนได้ด้วย ขอความเชี่ยวชาญและมีตัวอย่างในการเคยทำ",
+    "title": "หาคนทำระบบ crm หลังบ้าน",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "5000",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-23T09:37:23.397292Z",
+    "updated_at": "2026-12-23T09:37:24.746791Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
+    },
+    "user_id": "95bf9db0-0da8-446e-9899-c89abd7a318f",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T09:37:23.348959Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2026-12-23",
+    "freelance_offers_count": 11,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "5000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-23T14:30:39.531Z"
+  },
+  {
     "id": "d8e93027-c255-48f6-a32f-12a0c0bbd176",
     "status": "open",
     "tag": {
@@ -97,153 +294,5 @@
       "ออกแบบ UX UI"
     ],
     "matchedAt": "2026-12-22T15:29:02.670Z"
-  },
-  {
-    "id": "e3878a69-3853-4226-936c-07052f587205",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "full-time",
-    "description": "1.วิเคราะห์และวางแผนงานทางการตลาด\n2.สามารถสื่อสารและประสานงานกับทีมต่างๆ\n3.โฆษณาการขาย\n4.เขียนเว็บไซต์ได้\n5.มีความรู้เรื่องเครื่องมือและแพลตฟอร์มโซเชียลมีเดีย",
-    "title": "Digital Marketing",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-22T06:22:17.047699Z",
-    "updated_at": "2026-12-22T06:22:18.763720Z",
-    "user_id": "d1a6e26e-d562-4f81-b774-f249d03ccb36",
-    "already_offered": false,
-    "brief_url": "https://www.facebook.com/MediumRareCNX/?locale=th_TH",
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-21T06:22:16.997762Z",
-    "freelance_offers_count": 1,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": false,
-      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "d1a6e26e-d562-4f81-b774-f249d03ccb36",
-      "username": "otn8910m",
-      "display_name": "อัญชลี",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-22T07:57:01.074Z"
-  },
-  {
-    "id": "e1c60350-34ff-4b54-b361-72ad614efd0f",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "หานักพัฒนาแอป iPhone ครับ 📱\nอยากทำแอปซื้อขายเสื้อผ้ามือสอง ���ริ่มจากกลุ่มนักเรียนโรงเรียนนานาชาติ\nฟีเจอร์เวอร์ชันแรก:\n• สมัครสมาชิกและยืนยันตัวด้วยอีเมลโรงเรียน\n• ลงขายสินค้าพร้อมรูปและราคา\n• ค้นหาและดูสินค้า\n• แชทระหว่างผู้ซื้อและผู้ขาย\n• รายงาน/บล็อกผู้ใช้\n• หน้าแอดมิน\n(ยังไม่มีระบบชำระเงิน แต่อาจเพิ่มในอนาคต)\nผู้ใช้อาจมีอายุต่ำกว่า 18 ปี จึงให้ความสำคัญกับความปลอดภัยและข้อมูลส่วนตัว\nรบกวนแจ้ง:\n1. ผลงานแอปที่เคยทำ\n2. ราคารวมและระยะเวลา\n3. รวมการขึ้น App Store และ Source Code ไหม\n4. ค่าใช้จ่ายรายเดือนและระยะเวลาแก้บั๊กฟรี\nสนใจทักมาได้เลยครับ 🙏",
-    "title": "App Developer",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-22T05:55:51.778408Z",
-    "updated_at": "2026-12-22T05:55:53.232971Z",
-    "user_id": "93bcefd5-d3e9-442c-bdbf-6b6ed7a1b6c8",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-21T05:55:51.727911Z",
-    "freelance_offers_count": 7,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.6.2;iPad;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-22T07:56:59.763Z"
-  },
-  {
-    "id": "e106afba-35ec-4f85-83c0-8c933a919d27",
-    "status": "open",
-    "tag": {
-      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
-      "name": "กราฟิกดีไซน์",
-      "sort": 7
-    },
-    "type": "freelance",
-    "description": "โปรแกรม Figma มีลิ้งค์ให้เข้า\nออกแบบตามแบบที่มอบให้\nส่งมอบภายใน 22/12/69 เวลา22:50 หากการออกแบบสวยหรือมีแนวคิดออกแบบมากกว่านั้นเพิ่มติ๊บให้ค่ะ",
-    "title": "ทำโปรแกรม Figma ส่งภายใน วันนี้วันที่21 เวลา22:50 มีแบบให้ดูพร้อมโพโตไทบ์ ทำงานดีมีติ้บให้ค่ะ",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "200",
-    "is_anonymous": true,
-    "inserted_at": "2026-12-22T05:02:42.734377Z",
-    "updated_at": "2026-12-22T05:02:44.417168Z",
-    "user_id": "0b9d017f-4e69-4a15-bfde-e166ef3268c3",
-    "already_offered": false,
-    "brief_url": "https://www.figma.com/design/ta8juWzIN5d9t7YLYBVatk/%E0%B8%AA%E0%B8%B8%E0%B8%A3%E0%B9%80%E0%B8%81%E0%B8%B5%E0%B8%A2%E0%B8%A3%E0%B8%95%E0%B8%B4%E0%B9%8C-%E0%B8%A8%E0%B8%B4%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%A1-18-3-12-%E0%B8%87%E0%B8%B2%E0%B8%99-Figma?node-id=0-1&t=L8y7W2ptZrcNW722-1",
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2026-12-22",
-    "expired_at": "2027-01-21T05:02:42.616977Z",
-    "freelance_offers_count": 3,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.6.1;iPhone;11.20.0-6005996"
-    },
-    "require_english_speaker": true,
-    "usage_type": "business",
-    "user_profile": {
-      "id": null,
-      "username": null,
-      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "200",
-    "matchedCategories": [
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-12-22T07:56:58.159Z"
   }
 ]
