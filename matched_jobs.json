@@ -1,5 +1,103 @@
 [
   {
+    "id": "6c695ff3-556d-4235-9e1a-819a79e8ad16",
+    "status": "open",
+    "tag": {
+      "id": "529766b3-d027-4e00-bc92-baa77c45901f",
+      "name": "ธุรกิจและการเงิน",
+      "sort": 5
+    },
+    "type": "freelance",
+    "description": "Client Finance\nEvent: AFI Forum 2027\nEvent Website: https://www.afiforum.com\n📍 Venue: The Athenee Hotel, Bangkok, Thailand\n📅 Working Dates: 20–21 January 2027 (2 Days)\n\n⏰ Working Hours: 08:00–18:00 (1-hour break)\nShorter working hours may be considered.\nJob Description\nEventLingua is looking for 2 experienced English-speaking Sales Representatives to represent and promote our client’s payment application at an international finance conference.\nMain Responsibilities:\n* Introduce and promote the payment application to international conference attendees.\n* Explain how the payment application works, including its features and benefits.\n* Engage with potential customers and encourage them to use the application.\n* Demonstrate the application and answer customer questions professionally.\n* Represent the client and maintain a professional image throughout the event.\nQualifications\n* Fluent in English with excellent communication and presentation skills.\n* Good understanding of payment applications, digital payments, and financial technology (FinTech).\n* Previous work experience in banking, finance, investment, or payment application services is required.\n* Candidates with experience working for international banks or financial institutions will be given special consideration.\n* Must have relevant professional experience. Experienced candidates only.\n* Open to all genders.\n* No age restrictions. Candidates of all ages are welcome to apply.\nCompensation & Benefits\nTHB 3,000 / person / day\nInterview & Selection\n\n* Online interview with the client is required.\n* Candidates must be available for both working dates.\n* Only candidates with relevant professional experience will be considered.\n\nHow to Apply\n\nInterested candidates, please send your updated CV, a recent photo, and relevant work experience to \n**********",
+    "title": "2 English-Speaking FinTech Sales Event",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "6000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-23T16:04:25.564444Z",
+    "updated_at": "2026-12-23T16:04:27.300475Z",
+    "brief_url": " https://www.afiforum.com",
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
+    },
+    "user_id": "424a5194-c126-4026-a657-14c3f4413f4d",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T16:04:25.493043Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2027-01-20",
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "424a5194-c126-4026-a657-14c3f4413f4d",
+      "username": "yayakitiya",
+      "display_name": "kitiya upipat",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/424a5194-c126-4026-a657-14c3f4413f4d/profile/37d6fe4d-be90-43b4-b386-73fb88c69081.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "6000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-23T20:06:00.908Z"
+  },
+  {
+    "id": "444e46bc-701d-4694-b545-6c514d70e166",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "Set plugin ให้ใช้งานได้\n\t\nTheme My Login \nImport and export users and customers\nContent Control\nมีโลโก้ให้ 1 ตัว\nขอให้มีคุณสมบัติดังนี้\n1.สามารถให้ User ที่มีอยู่ เข้าไปใน Database ได้ มีประมาณ 25000  user\n2.สามารถแปะ Banner โดยที่ ผู้ที่ไม่ได้ Login คลิกไม่ได้ ส่วนผู้ที่เป็นสมาชิก คลิกแบนเนอร์ได้ทั้งหมด",
+    "title": "คนทำเวบ Wordpress",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "800",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-23T15:55:39.014295Z",
+    "updated_at": "2026-12-23T15:55:40.307316Z",
+    "brief_url": "https://amble.aas.com.sg/",
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:162.0) Gecko/20100101 Firefox/162.0"
+    },
+    "user_id": "4324011c-cfd1-4cd9-b6b6-15421af35275",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-22T15:55:38.994147Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": "2026-12-26",
+    "freelance_offers_count": 5,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": "4324011c-cfd1-4cd9-b6b6-15421af35275",
+      "username": "pound_84",
+      "display_name": "Pound",
+      "image_url": "https://storage.googleapis.com/fastwork-static/7d730b2f-d98e-46f8-a774-6cf136ef4c2d.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "800",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-23T20:05:59.121Z"
+  },
+  {
     "id": "0ab99799-79da-418e-a98d-e51ae9920b92",
     "status": "open",
     "tag": {
@@ -195,104 +293,5 @@
       "พัฒนาเว็บไซต์"
     ],
     "matchedAt": "2026-12-23T14:30:39.531Z"
-  },
-  {
-    "id": "d8e93027-c255-48f6-a32f-12a0c0bbd176",
-    "status": "open",
-    "tag": {
-      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
-      "name": "การตลาด",
-      "sort": 4
-    },
-    "type": "freelance",
-    "description": "สวัสดีครับ ผมชื่อ Kirill ทำธุรกิจออกแบบและพัฒนาเว็บไซต์ กำลังมองหาผู้ช่วยที่สามารถสื่อสารภาษาไทยและภาษาอังกฤษได้ดี เพื่อร่วมงานในระยะยาว\n\nลักษณะงาน\n• โทรติดต่อโรงแรม ร้านอาหาร ร้านนวด และธุรกิจอื่น ๆ ตามรายชื่อที่จัดเตรียมให้\n• แนะนำบริการออกแบบเว็บไซต์ของเราเบื้องต้น\n• ขออนุญาตส่งรายละเอียดและตัวอย่างเว็บไซต์เพิ่มเติมให้กับธุรกิจที่สนใจ\n• รายงานผลการโทรเป็นภาษาอังกฤษสั้น ๆ\n\nไม่จำเป็นต้องปิดการขาย เพียงแค่ทางธุรกิจตกลงให้เราส่งข้อความแนะนำบริการเพิ่มเติม และให้ช่องทางติดต่อที่ถูกต้อง ก็ถือว่าเป็นสายที่สำเร็จ\n\nค่าตอบแทนและโอกาสในการเติบโต\n• เริ่มต้น 200 บาทต่อสายที่สำเร็จ\n• ขั้นต่ำ 1 ���าย และสูงสุด 3 สายที่สำเร็จต่อวันทำงาน\n• เพิ่มค่าตอบแทน 5% จากอัตราปัจจุบันอย่างถาวรทุก ๆ 10 สายที่สำเร็จ\n• อัตราสูงสุด 400 บาทต่อสาย\n• มีโอกาสสร้างรายได้สูงสุด 1,200 บาทต่อวัน\n• ค่าตอบแทนคิดตามจำนวนสายที่สำเร็จเท่านั้น\n\nคุณสมบัติ\n• พูดภาษาไทยได้คล่อง\n• สามารถสื่อสารภาษาอังกฤษได้ดี\n• มีทักษะการเจรจาและมนุษยสัมพันธ์ดี\n• มีความรับผิดชอบ ซื่อสัตย์ และเป็นมืออาชีพ\n• ยินดีรับนักศึกษาและผู้ที่ต้องการหารายได้เสริม\n• ไม่จำเป็นต้องมีประสบการณ์ด้านการขาย\n\nข้อดีของงาน\n• ทำงานจากที่ไหนก็ได้ในประเทศไทย\n• เวลาทำงานยืดหยุ่น\n• มีโอกาสร่วมงานระยะยาว\n• มีระบบเพิ่มค่าตอบแทนตามผลงานที่ชัดเจน\n\nหากสนใจ กรุณาแนะนำตัวเป็นภาษาอังกฤษสั้น ๆ พร้อมแจ้งประสบการณ์และเวลาที่สะดวกในการทำงาน\n\nขอบคุณครับ",
-    "title": "ผู้ช่วยโทรติดต่อลูกค้า (ไทย–อังกฤษ) ทำงานที่บ้าน รายได้ 200–400 บาทต่อสายที่สำเร็จ",
-    "is_owner": false,
-    "source": "jobboard_web",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-22T12:53:12.013931Z",
-    "updated_at": "2026-12-22T12:53:13.085566Z",
-    "user_id": "a95c44f8-220f-404c-9c1e-0945df917343",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-21T12:53:11.969473Z",
-    "freelance_offers_count": 6,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "a95c44f8-220f-404c-9c1e-0945df917343",
-      "username": "f1t47ebf",
-      "display_name": "f1t47ebf",
-      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-12-22T15:29:03.919Z"
-  },
-  {
-    "id": "354d592f-959c-47c1-ac5e-083f55002622",
-    "status": "open",
-    "tag": {
-      "id": "2a0001e2-d5d9-4fb8-92da-f4a805c47044",
-      "name": "ไอทีโซลูชั่น",
-      "sort": 18
-    },
-    "type": "freelance",
-    "description": "ตามหาSoftware engineer /Computer engineerมาช่วยสร้าง พัฒนาApplication \nต้องการคุยรายละเอียด และเห็นพอร์ตการทำงานก่อน\n\n",
-    "title": "หา Software engineer UI UX มาพัฒนาApplication",
-    "is_owner": false,
-    "source": "jobboard_web_home_nav-bar",
-    "files": [],
-    "kind": "enterprise",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-22T11:56:35.735422Z",
-    "updated_at": "2026-12-22T11:56:37.459213Z",
-    "user_id": "73f4be8c-0f1c-4855-843d-5e51342e3257",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-21T11:56:35.689415Z",
-    "freelance_offers_count": 1,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0.1 Mobile/15E148 Safari/604.1"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "73f4be8c-0f1c-4855-843d-5e51342e3257",
-      "username": "tawtaw",
-      "display_name": "tawtaw",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/73f4be8c-0f1c-4855-843d-5e51342e3257/profile/13ce6e86-f9dc-4388-8587-53421e6801a2.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-12-22T15:29:02.670Z"
   }
 ]
