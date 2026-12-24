@@ -1,9 +1,4 @@
 [
-  "[2026-12-23T20:06:01.006Z]     Notification sent successfully.",
-  "[2026-12-23T20:06:00.909Z]   FOUND NEW TARGET JOB: 2 English-Speaking FinTech Sales Event (Cats: พัฒนาเว็บไซต์) (Budget: 6000 THB)",
-  "[2026-12-23T20:05:59.907Z]     Notification sent successfully.",
-  "[2026-12-23T20:05:59.152Z]   FOUND NEW TARGET JOB: คนทำเวบ Wordpress (Cats: พัฒนาเว็บไซต์) (Budget: 800 THB)",
-  "[2026-12-23T20:05:58.156Z] Checking Fastwork for new job posts...",
-  "[2026-12-23T20:05:58.155Z] Auto-cleanup: Removed 48 seen job tracking IDs older than 1 day(s).",
-  "[2026-12-23T20:05:58.152Z] Auto-cleanup: Removed 2 matched jobs older than 1 day(s)."
+  "[2026-12-24T00:11:03.554Z] Checking Fastwork for new job posts...",
+  "[2026-12-24T00:11:03.552Z] Auto-cleanup: Removed 14 seen job tracking IDs older than 1 day(s)."
 ]
