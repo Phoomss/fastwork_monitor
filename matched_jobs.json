@@ -1,5 +1,152 @@
 [
   {
+    "id": "02e0f043-0ba1-487d-9d36-9f19cb5c3e41",
+    "status": "open",
+    "tag": {
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การตลาด",
+      "sort": 4
+    },
+    "type": "freelance",
+    "description": "เหมาะกับคนรับทำเพจ ยิงโฆษณา หรือดูแล LINE OA ที่มีโอกาสพูดคุยกับเจ้าของร้านค้าออนไลน์ รวมถึงคนที่รู้จักเจ้าของร้านหรือมีร้านค้าแถวบ้านที่เข้าไปแนะนำได้\n\nงานคือช่วยแนะนำบริการทำเว็บไซต์ร้านค้าออนไลน์ ราคา 5,900 บาท รับค่าคอม 1,000 บาทต่อร้านที่ซื้อสำเร็จ ไม่ต้องทำเว็บไซต์เอง ไม่ต้องปิดการขาย ทีมงานอธิบายรายละเอียดและดูแลการขายให้ทั้งหมด บทพูดและตัวอย่างจะส่งให้หลังรับเข้าร่วมงาน\n\nไม่จำเป็นต้องมีประสบการณ์ขาย แค่รู้จักเจ้าของร้านสัก 1 ราย หรือมีร้านแถวบ้านที่เข้าไปพูดคุยได้ ก็เริ่มได้ คนทำงานด้านอื่นที่สนใจสมัครได้เช่นกัน\n\nเป็นงานค่าคอมเท่านั้น ไม่มีเงินเดือนหรือค่าจ้างรายวัน ไม่ต้องลงทุน แจ้งชื่อกิจการก่อนลูกค้ามัดจำ จ่ายผ่านออเดอร์ Fastwork หลังลูกค้าชำระครบ ไม่จ่ายตอนมัดจำ ไม่มีค่าคอมจากค่าต่ออายุ ลูกค้าโอนเข้าบัญชีบริษัทเท่านั้น\n\nสนใจสมัคร บอกหน่อยว่าตอนนี้ทำงานอะไรอยู่ แ���ะอยู่จังหวัดไหน",
+    "title": "หาคนแนะนำเว็บไซต์ร้านค้า ค่าคอม 1,000 บาทต่อร้าน",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "enterprise",
+    "budget": "1000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-24T10:48:32.008026Z",
+    "updated_at": "2026-12-24T10:48:33.198769Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-23T10:48:31.960704Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
+      "username": "warareok",
+      "display_name": "Warareok Banchee",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/b73a9c44-61a8-45c0-9efe-d670ec434045/profile/07aeeb2d-8334-44aa-ae2d-a189316b701f.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "1000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-24T13:03:03.207Z"
+  },
+  {
+    "id": "ff716d66-f92c-40ef-a62a-7867911da335",
+    "status": "open",
+    "tag": {
+      "id": "cedd5edf-03fa-40d4-9266-39af6992dc7b",
+      "name": "การต���าด",
+      "sort": 4
+    },
+    "type": "freelance",
+    "description": "เหมาะกับนักบัญชี สำนักงานบัญชี และที่ปรึกษาธุรกิจที่มีโอกาสพูดคุยกับเจ้าของกิจการ รวมถึงคนที่รู้จักเจ้าของธุรกิจหรือมีร้านค้าแถวบ้านที่เข้าไปแนะนำได้\n\nงานคือช่วยแนะนำบริการทำเว็บไซต์และระบบจัดการเฉพาะกิจการ รับค่าคอม 20% สูงสุด 2,000 บาทต่องานที่ซื้อสำเร็จ เหมาะกับกิจการที่ยังจดงานด้วยเอกสารหรือ Excel หลายไฟล์ ไม่ต้องประเมินราคา ไม่ต้องออกแบบระบบ และไม่ต้องปิดการขาย ทีมงานเก็บรายละเอียด ประเมินราคา อธิบายระบบ และดูแลการขายให้เอง บทพูดและตัวอย่างจะส่งให้หลั���รับเข้าร่วมงาน\n\nไม่จำเป็นต้องมีประสบการณ์ขาย แค่รู้จักเจ้าของกิจการสัก 1 ราย หรือมีร้านแถวบ้านที่เข้าไปพูดคุยได้ ก็เริ่มได้ คนทำงานด้านอื่นที่สนใจสมัครได้เช่นกัน\n\nเป็นงานค่าคอมเท่านั้น ไม่มีเงินเดือนหรือค่าจ้างรายวัน ไม่ต้องลงทุน แจ้งชื่อกิจการก่อนลูกค้ามัดจำ จ่ายผ่านออเดอร์ Fastwork หลังลูกค้าชำระครบ ไม่จ่ายตอนมัดจำ ไม่มีค่าคอมจากค่าต่ออายุ ลูกค้าโอนเข้าบัญชีบริษัทเท่านั้น\n\nสนใจสมัคร บอกหน่อยว่าตอนนี้ทำงานอะไรอยู่ และอยู่จังหวัดไหน",
+    "title": "หาคนแนะนำเว็บและระบบธุรกิจ ค่าคอมสูงสุด 2,000 บาท",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "enterprise",
+    "budget": "2000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-24T10:46:12.306916Z",
+    "updated_at": "2026-12-24T10:46:14.093408Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-23T10:46:12.250400Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "b73a9c44-61a8-45c0-9efe-d670ec434045",
+      "username": "warareok",
+      "display_name": "Warareok Banchee",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/b73a9c44-61a8-45c0-9efe-d670ec434045/profile/07aeeb2d-8334-44aa-ae2d-a189316b701f.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "2000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-24T13:03:02.083Z"
+  },
+  {
+    "id": "d0263b6d-2d9b-4eb2-8378-060376227032",
+    "status": "open",
+    "tag": {
+      "id": "b561a88b-03e5-4f03-8a6d-ba169671797d",
+      "name": "อื่นๆ",
+      "sort": 99
+    },
+    "type": "freelance",
+    "description": "งานคือสร้างโปรไฟล์มารองรับความสามารถของนายท่าน เรื่องเว็บไซต์ งานแอพลิเคชั่น Androin IOS โปรไฟล์ต้องหรูหราหมาเห่า ฮ้อง ฮ้อง แบบเห็นแล้วสะดุดตา ลูกค้าพร้อมจ้างทันที มีความครีเอทีฟ แตกต่างจากชาวบ้าน ชาวช่องเขา งบประมาณ 500 - 1000 บาท แล้วแต่ความพอใจของนายท่าน หากพอใจมากกว่านี้ อาจจะ ทิป ให้สักสองพัน ",
+    "title": "หาคนช่วยทำโปรไฟล์Fastwork ครับ ",
+    "is_owner": false,
+    "source": "jobboard_web_seller-center_top-nav-bar",
+    "files": [],
+    "kind": "standard",
+    "budget": "1000",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-24T09:14:59.560586Z",
+    "updated_at": "2026-12-24T09:15:00.945303Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.3 Safari/605.1.15"
+    },
+    "user_id": "68dfcfdd-c9a4-4a86-bece-61dbde2ac04b",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-23T09:14:59.540271Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": "2026-12-31",
+    "freelance_offers_count": 13,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "1000",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2026-12-24T13:03:00.884Z"
+  },
+  {
     "id": "6c695ff3-556d-4235-9e1a-819a79e8ad16",
     "status": "open",
     "tag": {
