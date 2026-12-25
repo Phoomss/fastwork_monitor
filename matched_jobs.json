@@ -47,55 +47,5 @@
       "พัฒนาแอปพลิเคชัน"
     ],
     "matchedAt": "2026-12-25T10:49:05.990Z"
-  },
-  {
-    "id": "61f4d4ad-77a7-46a0-b1d5-5d5d55de081c",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "ช่วยสร้างแอปตาม ref ที่บอกเกี่ยวกับแอปสื่ออินเตอร์เน็ตเช่น fadebook ig เป็นต้นต้องการสร้างแอปที่มีคนใช้มาแทนแอปแบบนั้นะเพราะตอนนี้มีคนเรียกร้องแอปที่เปิดใหม่และดีกว่าแอปแบบนั้นมีหลายคนมากที่โดน ig แบนจาก ai มากและมีคนที่รอแอปมาเปิดแทนมันฉัน��้องการคนที่สามารถทำแอปได้เขียน code ได้มาสร้างแอปให้มีไอเดียแล้วมีตัวอย่างให้",
-    "title": "หาคนสามารถทำแอปพลิเคชันได้เกี่ยวกับอินเทอร์เน็ต",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-24T16:50:20.656725Z",
-    "updated_at": "2026-12-24T16:50:22.493189Z",
-    "brief_url": null,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Android16;V2352;11.20.0-6005996"
-    },
-    "user_id": "d3ee893e-e60c-4653-a0af-a6422febb2ba",
-    "is_fastwork_pick": false,
-    "company_display_name": null,
-    "company_image_url": null,
-    "expired_at": "2027-01-23T16:50:20.612182Z",
-    "already_offered": false,
-    "business_type": "notspecified",
-    "deadline_at": null,
-    "freelance_offers_count": 0,
-    "is_official": false,
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "d3ee893e-e60c-4653-a0af-a6422febb2ba",
-      "username": "ihateig",
-      "display_name": "Lavender",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/d3ee893e-e60c-4653-a0af-a6422febb2ba/profile/48e639f7-81b5-4148-a102-cba83bea1602.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-24T19:28:22.461Z"
   }
 ]
