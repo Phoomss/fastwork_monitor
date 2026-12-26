@@ -1,7 +1,4 @@
 [
-  "[2026-12-26T15:06:57.581Z]     Notification sent successfully.",
-  "[2026-12-26T15:06:57.431Z]   FOUND NEW TARGET JOB: หาคนแก้โปรแกรม tts ไม่เสถียน (Cats: พัฒนาแอปพลิเคชัน) (Budget: 300 THB)",
-  "[2026-12-26T15:06:56.410Z] Checking Fastwork for new job posts...",
-  "[2026-12-26T15:06:56.410Z] Auto-cleanup: Removed 50 seen job tracking IDs older than 1 day(s).",
-  "[2026-12-26T15:06:56.408Z] Auto-cleanup: Removed 1 matched jobs older than 1 day(s)."
+  "[2026-12-26T19:22:59.305Z] Checking Fastwork for new job posts...",
+  "[2026-12-26T19:22:59.299Z] Auto-cleanup: Removed 46 seen job tracking IDs older than 1 day(s)."
 ]
