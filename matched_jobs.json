@@ -1,5 +1,54 @@
 [
   {
+    "id": "a8253747-9107-4d44-9c2a-5419fe8bf808",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "ต้องการจ้างทำเว็บไซต์ E-Commerce รูปแบบมาร์เก็ตเพลสหลายร้านค้า (Multi-vendor) ใช้ WordPress + WooCommerce + Dokan ค่ะ\nขอบเขตงานและฟังก์ชันที่ต้องการ:\n1. ระบบร้านค้าย่อย (Dokan): รองรับให้ร้านค้าย่อยสมัครเปิดร้านเอง ลงสินค้าเอง และแอดมินตั��งค่าหักค่าคอมมิชชันได้\n2. ดีไซน์และธีมสี: โทนสีส้ม-ดำ เน้นใช้งานง่ายบนมือถือ (Mobile-first) มีโลโก้เตรียมไว้ให้แล้ว หน้าหลักประกอบด้วย หน้าแรก, หน้ารวมสินค้า/หมวดหมู่, หน้าโปรโมชัน, หน้าร้านค้าย่อย, ระบบสมัครสมาชิก/สมัครเปิดร้านค้า และหน้าติดต่อเรา\n3. ระบบตะกร้าสินค้า: รองรับการหยิบสินค้าจากหลายร้านค้าลงตะกร้าเดียวกัน และคำนวณค่าจัดส่งแยกตามร้านค้าได้\n4. ฟังก์ชันเสริม:\n\t• ระบบวงล้อสุ่มส่วนลด / แจกโค้ดส่วนลด (Gamification)\n\t• ระบบ Payment Gateway รองรับ QR PromptPay และบัตรเครดิต/เดบิต\n\t• แจ้งเตือนออเดอร์เข้า LINE Official Account ของเจ้าของเว็บ\nสิ่งที่เตรียมไว้พร้อมแล้ว:\n• จดโดเมนเนม และเช่าโฮสติ้งไทย (HostAtom - DirectAdmin พร้อม Elementor Pro) เรียบร้อยแล้วค่ะ\nขอฟรีแลนซ์ที่มีประสบการณ์ทำเว็บ WordPress + WooCommerce / Multi-vendor รบกวนทักแชทเสนอราคา ระยะเวลาทำงาน และส่งตัวอย่างผลงานเว็บขายของที่เคยทำมาประกอบการตัดสินใจหน่อยนะคะ ขอบคุณค่ะ",
+    "title": "รับทำเว็บไซต์ E-Commerce มาร์เก็ตเพลสหลายร้านค้า (WordPress + WooCommerce + Dokan)",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "20000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-27T05:45:28.208618Z",
+    "updated_at": "2026-12-27T05:45:29.221701Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS18.7.8;iPhone;11.20.0-6005996"
+    },
+    "user_id": "3416ec73-058b-4168-8648-21bd539285a1",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-26T05:45:28.155543Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2027-01-27",
+    "freelance_offers_count": 5,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "3416ec73-058b-4168-8648-21bd539285a1",
+      "username": "yr0w8tjk",
+      "display_name": "Aoimall",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "20000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-27T08:29:11.914Z"
+  },
+  {
     "id": "a8ac049c-6fd7-4241-8fab-e82aae439f98",
     "status": "open",
     "tag": {
