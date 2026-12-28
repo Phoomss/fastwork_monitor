@@ -1,5 +1,54 @@
 [
   {
+    "id": "da79298f-9cfc-448a-aec1-9ee0ba630364",
+    "status": "open",
+    "tag": {
+      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
+      "name": "กราฟิกดีไซน์",
+      "sort": 7
+    },
+    "type": "freelance",
+    "description": "📢 ตามหา Freelance Graphic Designer\nแบรนด์ FIL AUTOTECH ผู้จัดจำหน่ายผลิตภัณฑ์และอะไหล่รถยนต์ กำลังมองหากร��ฟิกดีไซเนอร์ที่มีความคิดสร้างสรรค์ สำหรับออกแบบงานส่งเสริมการขายและสื่อสิ่งพิมพ์\nรายละเอียดงาน\nBanner สำหรับประชาสัมพันธ์สินค้า (ไวนิล)\nเสื้อยืด FIL แนว Motorsport / Racing / Streetwear\nกล่องบรรจุภัณฑ์ Cabin Filter\nShelf Talker สำหรับสินค้าสเปรย์\nคุณสมบัติที่ต้องการ\nมีความคิดสร้างสรรค์ ออกแบบได้ทันสมัยและมีเอกลักษณ์\nสามารถออกแบบตาม Brand CI ได้\nมีประสบการณ์ออกแบบ Packaging และสื่อส่งเสริมการขาย\nสามารถจัดทำ Mockup และไฟล์พร้อมส่งผลิตได้\nรับฟังความคิดเห็นและแก้ไขงานตามบรีฟได้\nส่งงานตรงตามกำหนดเวลา\nทางเรามี Reference โลโก้ และรายละเอีย���สินค้าให้เบื้องต้น\nผู้ที่สนใจสามารถส่ง Portfolio พร้อมเรทราคา ระยะเวลาการทำงาน และช่องทางติดต่อทาง Inbox ได้เลยค่ะ\nหากเคยออกแบบงานเกี่ยวกับแบรนด์ยานยนต์หรืออะไหล่รถยนต์ จะพิจารณาเป็นพิเศษค่ะ",
+    "title": " Freelance Graphic Designer",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "enterprise",
+    "budget": "0",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-28T02:23:00.845838Z",
+    "updated_at": "2026-12-28T02:23:02.653286Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "ceeee69d-ac5d-460a-b38e-0120d7d8f60a",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-27T02:23:00.798727Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2027-01-30",
+    "freelance_offers_count": 1,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "ceeee69d-ac5d-460a-b38e-0120d7d8f60a",
+      "username": "tpvpmmbn",
+      "display_name": "SunPlus",
+      "image_url": "https://storage.googleapis.com/fastwork-static/7459d157-156b-4bc9-aca9-7afe491a2327.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": null,
+    "matchedCategories": [
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2026-12-28T03:00:45.721Z"
+  },
+  {
     "id": "a8253747-9107-4d44-9c2a-5419fe8bf808",
     "status": "open",
     "tag": {
