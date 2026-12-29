@@ -1,5 +1,54 @@
 [
   {
+    "id": "dd987201-23bd-4450-9b73-60cdd0d3b665",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "บรีฟงาน\nสวัสดีครับพี่ๆ ชาวฟรีแลนซ์ทุกท่าน\nผมเป็นนิสิต/นักศึกษาที่กำลังทำวิจัยเรื่อง \"ผู้ประกอบวิชาชีพอิสระ/ฟรีแลนซ์ในประเทศไทย\" จึงขอความอนุเคราะห์พี่ๆ ที่มีคุณสมบัติตรงตามเกณฑ์ ช่วยสละเวลาทำแบบสอบถามสัก 10-15 นาที ครับ\nคุณสมบัติผู้ตอบแบบสอบถาม:\n-อายุ 30 ปีขึ้นไป\n-สำเร็จการศึกษาระดับปริญญาตรีขึ้นไป\n-มีประสบการณ์ทำงานรวมอย่างน้อย 5 ปี\n-ปัจจุบันประกอบอาชีพอิสระ/ฟรีแลน���์ โดยใช้ความรู้หรือทักษะเฉพาะทาง (Ipro) เช่น ออกแบบ, สื่อดิจิทัล, สถาปัตย์/วิศวะ, ไอที/เว็บไซต์, การตลาดดิจิทัล, เขียน/แปล, ที่ปรึกษา, บัญชี/การเงิน/กฎหมาย ฯลฯ\nถ้ามีพอร์ตจะดีมากครับ",
+    "title": "คนตอบแบบสอบถามให้",
+    "is_owner": false,
+    "source": "jobboard_web_web_chat_profile-menu_jobboard",
+    "files": [],
+    "kind": "standard",
+    "budget": "100",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-29T16:43:14.170593Z",
+    "updated_at": "2026-12-29T16:43:15.556453Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "7c021656-fb30-4f31-bc93-b7c0677ee122",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-28T16:43:14.152684Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": null,
+    "freelance_offers_count": 4,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญช��ไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "100",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-29T19:09:22.157Z"
+  },
+  {
     "id": "a1241bc5-6d23-4d08-bd0e-ccaa6bb52d85",
     "status": "open",
     "tag": {
