@@ -96,54 +96,5 @@
       "พัฒนาแอปพลิเคชัน"
     ],
     "matchedAt": "2026-12-28T21:23:35.734Z"
-  },
-  {
-    "id": "19b35fa8-d97d-4592-af52-4d424b1d2d70",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "freelance",
-    "description": "กำลังมองหา Freelance หรือทีมพัฒนาเว็บไซต์ที่มีประสบการณ์ด้าน Website Design & Development เพื่อออกแบบและพัฒนาเว็บไซต์สำหรับโครงการบ้านพักอาศัยระดับ Luxury โดยต้องการเว็บไซต์ที่มีเอกลักษณ์ ถ่ายทอดแนวคิดและเรื่องราวของโครงการผ่านงานออกแบบและประสบการณ์การใช้งานที่น่าสนใจ\n\nหากสนใจ สามารถส่ง Portfolio พร้อมรายละเอียดผลงานและข้อเสนอเบื้องต้นเข้ามาเพื่อพิจารณาได้เลยค่ะ",
-    "title": "รับสมัคร Freelance / ทีมออกแบบและพัฒนาเว็บไซต์โครงการบ้าน Luxury",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "200000",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-28T07:48:22.982317Z",
-    "updated_at": "2026-12-28T07:48:25.223114Z",
-    "user_id": "1b648544-0c93-40c6-a118-4e0d1f4092f4",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2027-02-14",
-    "expired_at": "2027-01-27T07:48:22.932396Z",
-    "freelance_offers_count": 18,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS18.6.2;iPad;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "1b648544-0c93-40c6-a118-4e0d1f4092f4",
-      "username": "bavgzz9",
-      "display_name": "bavgzz6",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/1b648544-0c93-40c6-a118-4e0d1f4092f4/profile/e4ce6652-4671-458c-8b44-657189abdca4.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "200000",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-28T11:00:06.114Z"
   }
 ]
