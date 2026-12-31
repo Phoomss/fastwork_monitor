@@ -1,5 +1,103 @@
 [
   {
+    "id": "eaaf6305-1a45-41ea-9054-c36521750e8c",
+    "status": "open",
+    "tag": {
+      "id": "2cd7eb5b-7ee8-4756-b050-8728a8ad7714",
+      "name": "พัฒนาตนเอง",
+      "sort": 9
+    },
+    "type": "freelance",
+    "description": "อยากจะออกแบบและเขียนเว็บไซต์ จนถึงขึ้นเว็บให้ใช้งานได้จริง ด้วย AI 100% เป็นไปได้หรือไม่\nแชร์เทคนิค รวมถึงปูพื้นฐานสำคัญ",
+    "title": "คนที่เชี่ยวชาญการใช้งาน AI เพื่อพัฒนาโปรแกรม ขอคนที่เข้าใจลึก และมีประสบการณ์���ำงานในสายนี้",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "20000",
+    "is_anonymous": true,
+    "inserted_at": "2026-12-31T17:56:50.338741Z",
+    "updated_at": "2026-12-31T17:56:52.072876Z",
+    "user_id": "e576c808-0d26-495a-8f3e-596ef6c539b9",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": null,
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2027-01-03",
+    "expired_at": "2027-01-30T17:56:50.321198Z",
+    "freelance_offers_count": 5,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "20000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-31T22:00:47.413Z"
+  },
+  {
+    "id": "efd2b9e5-55df-45a9-84bb-ff03f0995cf9",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "หาคนสอนใช้AIตัดต่อคลิป ใช้โปรแกรมต่างๆ แนะนำและสอนใช้งานจนสามารถสร้างคลิป ออกมาได้\n\nใครสามารถสอนได้ทักมาคับ",
+    "title": "หาคนสอนใช้AI ตีดต่อคลิป",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "1000",
+    "is_anonymous": false,
+    "inserted_at": "2026-12-31T17:34:22.658410Z",
+    "updated_at": "2026-12-31T17:34:24.458530Z",
+    "user_id": "1ffd682e-e7f0-47a0-8e39-239a7232d226",
+    "already_offered": false,
+    "brief_url": null,
+    "business_type": "notspecified",
+    "company_display_name": null,
+    "company_image_url": null,
+    "deadline_at": "2027-01-08",
+    "expired_at": "2027-01-30T17:34:22.606403Z",
+    "freelance_offers_count": 2,
+    "is_fastwork_pick": false,
+    "is_official": false,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Android17;CPH2765;11.20.0-6005996"
+    },
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": "1ffd682e-e7f0-47a0-8e39-239a7232d226",
+      "username": "maman123",
+      "display_name": "แมนนะ",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/1ffd682e-e7f0-47a0-8e39-239a7232d226/profile/0367f7c6-12e1-4f4c-b2a9-4ecd1ebe1fc3.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "1000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2026-12-31T22:00:46.230Z"
+  },
+  {
     "id": "b99327d5-80d7-4c57-ab49-152e81bca846",
     "status": "open",
     "tag": {
