@@ -1,7 +1,5 @@
 [
-  "[2026-12-31T22:00:47.814Z]     Notification sent successfully.",
-  "[2026-12-31T22:00:47.414Z]   FOUND NEW TARGET JOB: คนที่เชี่ยวชาญการใช้งาน AI เพื่อพัฒนาโปรแกรม ขอคนที่เข้าใจลึก และมีประสบการณ์���ำงานในสายนี้ (Cats: พัฒนาเว็บไซต์) (Budget: 20000 THB)",
-  "[2026-12-31T22:00:46.411Z]     Notification sent successfully.",
-  "[2026-12-31T22:00:46.230Z]   FOUND NEW TARGET JOB: หาคนสอนใช้AI ตีดต่อคลิป (Cats: พัฒนาเว็บไซต์) (Budget: 1000 THB)",
-  "[2026-12-31T22:00:45.266Z] Checking Fastwork for new job posts..."
+  "[2027-01-01T02:31:45.209Z] Checking Fastwork for new job posts...",
+  "[2027-01-01T02:31:45.208Z] Auto-cleanup: Removed 23 seen job tracking IDs older than 1 day(s).",
+  "[2027-01-01T02:31:45.205Z] Auto-cleanup: Removed 2 matched jobs older than 1 day(s)."
 ]
