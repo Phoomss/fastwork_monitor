@@ -1,5 +1,154 @@
 [
   {
+    "id": "2deb6df8-cee4-438e-b406-eb9ddd48023e",
+    "status": "open",
+    "tag": {
+      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
+      "name": "พัฒนาเว็บไซต์",
+      "sort": 16
+    },
+    "type": "freelance",
+    "description": "เราใช้ claude เป็นเบื้องต้น แต่อยากเก่งมากกว่านี้ อยากทำ chat bot ทำระบบเว็บต่างๆ อยากได้คนมีเทคนิคเจ๋งๆมาสอน ขอคนไม่เร่ง",
+    "title": "หาคนสอน claude ทำ chatbot ตอบลูกค้า เวลานี้ครับ",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "500",
+    "is_anonymous": false,
+    "inserted_at": "2027-01-01T17:57:33.199291Z",
+    "updated_at": "2027-01-01T17:57:34.570755Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "Android17;SM-S938B;11.20.0-6005996"
+    },
+    "user_id": "a76ed107-d4ed-4905-851a-6ca31c9e35c7",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-31T17:57:33.181108Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": "2027-01-02",
+    "freelance_offers_count": 0,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": "a76ed107-d4ed-4905-851a-6ca31c9e35c7",
+      "username": "bobbibion",
+      "display_name": "Nakarin Event",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/a76ed107-d4ed-4905-851a-6ca31c9e35c7/profile/f56af359-8bbc-4339-9a9d-f79d8c363617.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "500",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์"
+    ],
+    "matchedAt": "2027-01-01T18:06:00.142Z"
+  },
+  {
+    "id": "8e1be78a-6b2b-4b86-bcb1-d3324f72a772",
+    "status": "open",
+    "tag": {
+      "id": "186f6d74-04f4-4516-add6-065fc7afb284",
+      "name": "กราฟิกดีไซน์",
+      "sort": 7
+    },
+    "type": "freelance",
+    "description": "หาคน\nออกแบบ Branding, Logo & Packaging Design สำหรับแบรนด์สกินแคร์ระดับพรีเมียม\n\nกำลังมองหากราฟิกดีไซเนอร์ที่มีประสบการณ์ด้าน Branding และ Packaging Design เพื่อออกแบบอัตลักษ���์แบรนด์ ให้มีภาพลักษณ์ Premium Minimal, Modern, Clean และ Sophisticated ในสไตล์แบรนด์เวชสำอางระดับสากล\n\nขอบเขตงานที่ต้องการ\n\n1. ออกแบบโลโก้และอัตลักษณ์แบรนด์ (Brand Identity)\n2. กำหนดโทนสี ฟอนต์ และแนวทางการออกแบบแบรนด์\n3. ออกแบบบรรจุภัณฑ์ผลิตภัณฑ์ทั้งหมด 4 รายการ ได้แก่\n    * เจลล้างหน้าแบบหลอด\n    * เซรั่มแบบขวด Dropper+กล่อง\n    * ครีมบำรุงผิวแบบหลอด\n    * ผลิตภัณฑ์เสริมอาหารแบบกล่อง พร้อมซองด้านใน\n4. ออกแบบ Artwork สำหรับส่งโรงงานผลิตจริง พร้อมไฟล์ต้นฉบับ\n5. จัดทำ Product Mockup สำหรับใช้ในการนำเสนอและทำการตลาด\n6. ออกแบบภาพกราฟิกสำหรับเว็บไซต์และช่อ���ทางออนไลน์ (Website & Marketing Visual)\n\nสไตล์ที่ต้องการ\n\nPremium Minimalism เน้นความเรียบหรู สะอาด ทันสมัย ดูเป็นมืออาชีพ มีความน่าเชื่อถือในแบบเวชสำอางระดับพรีเมียม โดยผลิตภัณฑ์ทุกชิ้นต้องมีเอกลักษณ์และภาพลักษณ์ที่สอดคล้องกัน\n\n\nเปิดรับข้อเสนอราคา โดยพิจารณาจากคุณภาพและขอบเขตงาน",
+    "title": "หาคนออกแบบแบรนด์,โลโก้ สกินแคร์และอาหารเสริม +ออกแบบแพคเกจจิ้ง",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "10000",
+    "is_anonymous": true,
+    "inserted_at": "2027-01-01T14:20:26.065278Z",
+    "updated_at": "2027-01-01T14:20:27.481539Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
+    },
+    "user_id": "7c23636e-c0b3-47bd-b6d9-2f52069fd854",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-31T14:20:26.009171Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": "2027-01-14",
+    "freelance_offers_count": 11,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "10000",
+    "matchedCategories": [
+      "พัฒนาเว็บไซต์",
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2027-01-01T18:05:58.787Z"
+  },
+  {
+    "id": "440a9672-f348-412b-b41f-0824d8117863",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "1. หาคนเทสเกมส์มือถือในคอม เกี่ยวกับสปา \n2. คาดว่าใช้เวลาประมาณ 1-1.5 ชั่วโมง\n3. เล่าให้ฟังระหว่างเล่น ว่าตรงไหนเล่นแล้วงง ตรงไหนเข้าใจง่าย และถ้าแก้อยากให้แก้อย่างไร \n4. ถ้าเคยมีประสบการณ์ หรืออยู่ในแวดวงเล่นเกมส์ รู้คำศัพท์ ux ui จะพิจารณาเป็นพิเศษ \n5. อนุญาตให้อัดคลิป เปิดกล้อง และสกรีนหน้าจอตัวเกมส์ ",
+    "title": "คนเทสเกมส์ ทำในคอม อัดวิดิโอ zoom เปิดกล้อง ",
+    "is_owner": false,
+    "source": "jobboard_web",
+    "files": [],
+    "kind": "standard",
+    "budget": "500",
+    "is_anonymous": false,
+    "inserted_at": "2027-01-01T13:59:47.772230Z",
+    "updated_at": "2027-01-01T13:59:49.607206Z",
+    "brief_url": "https://giftjrc.itch.io/wellnesstown?fbclid=IwY2xjawWkkIJleHRuA2FlbQIxMABwZG9mBWJyaWQRMWZGUjVnZFRHbDlTWWw0emxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfJUXurBexx6AT2b8Fed47222uBrzd8IFPq3cM39mzQRsAAPgvJGdTq3OktKA_aem_r0UQWQ92d2nSNQ4v3_-O4g",
+    "processed_user_agent": {
+      "isMobile": false,
+      "source": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36"
+    },
+    "user_id": "b890202d-30f7-4303-9e0e-ee7a6f227550",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-01-31T13:59:47.749780Z",
+    "already_offered": false,
+    "business_type": null,
+    "deadline_at": null,
+    "freelance_offers_count": 7,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "personal",
+    "user_profile": {
+      "id": "b890202d-30f7-4303-9e0e-ee7a6f227550",
+      "username": "vba_avatar",
+      "display_name": "VBA_avatar",
+      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/b890202d-30f7-4303-9e0e-ee7a6f227550/profile/c4aa5f46-d57e-41cd-a7e7-2f55018eb085.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "500",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน",
+      "ออกแบบ UX UI"
+    ],
+    "matchedAt": "2027-01-01T18:05:57.539Z"
+  },
+  {
     "id": "eaaf6305-1a45-41ea-9054-c36521750e8c",
     "status": "open",
     "tag": {
@@ -96,202 +245,5 @@
       "พัฒนาเว็บไซต์"
     ],
     "matchedAt": "2026-12-31T22:00:46.230Z"
-  },
-  {
-    "id": "b99327d5-80d7-4c57-ab49-152e81bca846",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "ต้องการผู้ทดสอบแอปพลิเคชัน Android จำนวน 8 คน ระยะเวลา 14 วัน\n\nทดลองใช้งานฟีเจอร์ภายในแอป แจ้งข้อผิดพลาด และให้ข้อเสนอแนะเพื่อปรับปรุงระบบ โดยทดสอบผ่าน Google Play Closed Testing\n\n",
-    "title": "ทดสอบการใช้งานแอปพลิเคชัน Android",
-    "is_owner": false,
-    "source": "jobboard_app_me-job_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "100",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-31T12:04:54.114189Z",
-    "updated_at": "2026-12-31T12:04:55.199413Z",
-    "user_id": "e3a80020-fc81-416f-b23e-481990f3741b",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": "2027-01-14",
-    "expired_at": "2027-01-30T12:04:54.094827Z",
-    "freelance_offers_count": 8,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS27.2.1;iPhone;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "e3a80020-fc81-416f-b23e-481990f3741b",
-      "username": "barhara",
-      "display_name": "Full Stack Dev",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/e3a80020-fc81-416f-b23e-481990f3741b/profile/a0066f2d-9e7c-4772-991f-ab0dce2fde3d.jpg"
-    },
-    "freelance_offers": null,
-    "budget_2": "100",
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-31T16:27:05.513Z"
-  },
-  {
-    "id": "649c72b4-ca3b-43ec-877e-1b3765edb81e",
-    "status": "open",
-    "tag": {
-      "id": "4c7ee9da-5509-4ff1-b7c2-df81fb2ef06c",
-      "name": "พัฒนาเว็บไซต์",
-      "sort": 16
-    },
-    "type": "contract",
-    "description": "โปรแกรมเมอร์\nแถวอีสาน หนองคาย, อุดรธานี, ขอนแก่น, มหาสารคาม\n\n1. พัฒนาระบบช่างซ่อมบำรุง\n2. พัฒนาระบบ CRM แ��ะ Promotion\n3. พัฒนาระบบ Website ร้านค้า \n4. พัฒนาระบบสต็อก\n\nโปรเจ็กอื่นๆ\nมีงบให้ใข้ AI\nมีค่าน้ำ ค่าไฟ ค่าโทรศัพท์ และ ค่าเน็ต\nค่าที่พักฟรี",
-    "title": "โปรแกรมเมอร์",
-    "is_owner": false,
-    "source": "jobboard_app_me-job_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-31T09:13:10.369439Z",
-    "updated_at": "2026-12-31T09:13:11.668975Z",
-    "user_id": "2315f33a-1a7b-4adf-ab39-95aae3b4f038",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-30T09:13:10.316414Z",
-    "freelance_offers_count": 3,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.6;iPhone;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "2315f33a-1a7b-4adf-ab39-95aae3b4f038",
-      "username": "lfbiflsu",
-      "display_name": "พ",
-      "image_url": "https://lh3.googleusercontent.com/a-/AFdZucp3-4JbhNetgLGxlTwOtnsT8QWMuspCDW6vtrYrxg=s1337"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์"
-    ],
-    "matchedAt": "2026-12-31T16:27:04.288Z"
-  },
-  {
-    "id": "08e08d1f-4d29-4a40-b801-68993b71535b",
-    "status": "open",
-    "tag": {
-      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
-      "name": "พัฒนาแอปพลิเคชัน",
-      "sort": 20
-    },
-    "type": "freelance",
-    "description": "ต้องการคน\n\n1. ช่วยสร้างแชทบอท AI ตอบ หลายแพลตฟอร์ม แลเ หลายเพจ, แชลแนล Facebook, Tiktok, Whatapps\n\n2. ทำ dashboard รายงาน\n\n3. ยิง Ads อัตโนมัติ\n\n4. สร้างคอนเทน อัตโนมัติ",
-    "title": "คนสร้างระบบแชทบอท AI ตอบหลายแพลตฟอร์ม",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "0",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-31T09:07:48.662018Z",
-    "updated_at": "2026-12-31T09:07:49.962150Z",
-    "user_id": "2315f33a-1a7b-4adf-ab39-95aae3b4f038",
-    "already_offered": false,
-    "brief_url": null,
-    "business_type": "notspecified",
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-30T09:07:48.612811Z",
-    "freelance_offers_count": 12,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "iOS26.6;iPhone;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "business",
-    "user_profile": {
-      "id": "2315f33a-1a7b-4adf-ab39-95aae3b4f038",
-      "username": "lfbiflsu",
-      "display_name": "พ",
-      "image_url": "https://lh3.googleusercontent.com/a-/AFdZucp3-4JbhNetgLGxlTwOtnsT8QWMuspCDW6vtrYrxg=s1337"
-    },
-    "freelance_offers": null,
-    "budget_2": null,
-    "matchedCategories": [
-      "พัฒนาแอปพลิเคชัน"
-    ],
-    "matchedAt": "2026-12-31T16:27:03.192Z"
-  },
-  {
-    "id": "b09a0dff-ee74-447e-b7bd-32ec3dfa41fc",
-    "status": "open",
-    "tag": {
-      "id": "74361190-6891-4bcc-b244-30f90133f7e0",
-      "name": "รูปภาพและวิดีโอ",
-      "sort": 6
-    },
-    "type": "freelance",
-    "description": "รายละเอียดโปรเจกต์:\nกำลังมองหาฟรีแลนซ์สาย Motion Graphic / UI Animation เพื่อผลิตวิดีโอเปิดตัวแพลตฟอร์ม Samecoe (samecoe.com) คอมมูนิตี้สำหรับคนทำงานศิลปะและงานออกแบบโดยเฉพาะ\n\n\nไฮไลต์ฟีเจอร์ที่ต้องการนำเสนอในวิดีโอ:\n• Portfolio Showcase: พื้นที่อัปโหลดและโชว์ผลงานศิลปะ/ดีไซน์\n• Events & Community: อัปเดตอีเวนต์ศิลปะและพบปะครีเอเตอร์สายเดียวกัน\n• Art & Design Marketplace: ตลาดซื้อขายสินค้าเฉพาะทางด้านศิลปะและงานออกแบบ (ไม่ใช่สินค้าทั่วไป)\n• Direct Chat: ระบบแชทพูดคุยและติดต่อซื้อขาย/ร่วมงานกันได้โดยตรง\n\n\nขอบเขตงาน (Scope of Work):\n• รูปแบบงาน: Motion Graphic ผสม UI Animation (โชว์หน้าจอการใช้งานจริงบน Desktop / Mobile Mockup แบบลื่นไหล)\n• ความยาว: ประมาณ 30–45 วินาที (หรือตามความเหมาะสมที่เสนอ)\n• ขนาดไฟล์ (Aspect Ratio): 16:9 (สำหรับหน้าเว็บไซต์/YouTube) และ 9:16 (สำหรับ Reels / TikTok / Shorts)\n• องค์ประกอบ: ตัดต่อจังหวะกระชับ ทันสมัย ใส่ Sound Design / เพลงประกอบ (แบบถูกลิขสิทธิ์) และ Motion Text อธิบายฟีเจอร์\n• สิ่งที่ทางเรามีให้: โลโก้, Brand CI, ภาพหน้าจอ UI / ไฟล์ดีไซน์ (Figma/Assets) และบรีฟลำดับเนื้อหาเบื้องต้น\nสไตล์ที่มองหา (Mood & Tone):\n• Modern, Creative, Clean, มีลูกเล่นสมกับเป็นแพลตฟอร์มของคนทำงานศิลปะและดีไซน์ ไม่ดูแข็งหรือเป็นทางการจนเกินไป",
-    "title": "ตามหา Motion Graphic Designer ทำวิดีโอเปิดตัวแพลตฟอร์ม (Application / Web Launch Video) สำหรับคอมมูนิตี้สายศิลปะและงานออกแบบ (Samecoe)",
-    "is_owner": false,
-    "source": "jobboard_app_jobboard_home_floating-button",
-    "files": [],
-    "kind": "standard",
-    "budget": "2500",
-    "is_anonymous": false,
-    "inserted_at": "2026-12-31T08:48:39.775666Z",
-    "updated_at": "2026-12-31T08:48:41.400325Z",
-    "user_id": "40d8f21a-083b-4538-829b-a3419c57cf05",
-    "already_offered": false,
-    "brief_url": "https://samecor.com",
-    "business_type": null,
-    "company_display_name": null,
-    "company_image_url": null,
-    "deadline_at": null,
-    "expired_at": "2027-01-30T08:48:39.757608Z",
-    "freelance_offers_count": 7,
-    "is_fastwork_pick": false,
-    "is_official": false,
-    "processed_user_agent": {
-      "isMobile": true,
-      "source": "Android17;SM-A376B;11.20.0-6005996"
-    },
-    "require_english_speaker": false,
-    "usage_type": "personal",
-    "user_profile": {
-      "id": "40d8f21a-083b-4538-829b-a3419c57cf05",
-      "username": "monolith.design",
-      "display_name": "MONOLITH.DESIGN",
-      "image_url": "https://fw-fileupload-th.s3.ap-southeast-1.amazonaws.com/users/40d8f21a-083b-4538-829b-a3419c57cf05/profile/339c33e0-27ad-42b6-af8a-8a9a34e4535e.png"
-    },
-    "freelance_offers": null,
-    "budget_2": "2500",
-    "matchedCategories": [
-      "พัฒนาเว็บไซต์",
-      "ออกแบบ UX UI"
-    ],
-    "matchedAt": "2026-12-31T16:27:02.027Z"
   }
 ]
