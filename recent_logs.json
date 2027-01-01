@@ -1,11 +1,5 @@
 [
-  "[2027-01-01T18:06:00.275Z]     Notification sent successfully.",
-  "[2027-01-01T18:06:00.142Z]   FOUND NEW TARGET JOB: หาคนสอน claude ทำ chatbot ตอบลูกค้า เวลานี้ครับ (Cats: พัฒนาเว็บไซต์) (Budget: 500 THB)",
-  "[2027-01-01T18:05:59.140Z]     Notification sent successfully.",
-  "[2027-01-01T18:05:58.788Z]   FOUND NEW TARGET JOB: หาคนออกแบบแบรนด์,โลโก้ สกินแคร์และอาหารเสริม +ออกแบบแพคเกจจิ้ง (Cats: พัฒนาเว็บไซต์, ออกแบบ UX UI) (Budget: 10000 THB)",
-  "[2027-01-01T18:05:57.787Z]     Notification sent successfully.",
-  "[2027-01-01T18:05:57.539Z]   FOUND NEW TARGET JOB: คนเทสเกมส์ ทำในคอม อัดวิดิโอ zoom เปิดกล้อง  (Cats: พัฒนาแอปพลิเคชัน, ออกแบบ UX UI) (Budget: 500 THB)",
-  "[2027-01-01T18:05:56.592Z] Checking Fastwork for new job posts...",
-  "[2027-01-01T18:05:56.592Z] Auto-cleanup: Removed 37 seen job tracking IDs older than 1 day(s).",
-  "[2027-01-01T18:05:56.590Z] Auto-cleanup: Removed 4 matched jobs older than 1 day(s)."
+  "[2027-01-01T23:29:05.162Z] Checking Fastwork for new job posts...",
+  "[2027-01-01T23:29:05.162Z] Auto-cleanup: Removed 9 seen job tracking IDs older than 1 day(s).",
+  "[2027-01-01T23:29:05.160Z] Auto-cleanup: Removed 2 matched jobs older than 1 day(s)."
 ]
