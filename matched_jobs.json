@@ -1,5 +1,54 @@
 [
   {
+    "id": "bf744819-1c75-49fb-9ba3-d89c96688d05",
+    "status": "open",
+    "tag": {
+      "id": "c82d3ff0-c1c1-4b39-b9e3-124e513eb66c",
+      "name": "พัฒนาแอปพลิเคชัน",
+      "sort": 20
+    },
+    "type": "freelance",
+    "description": "AI  เชื่อมกับ Line OA เป็นแชทบอท สร้างบริการคุยกับผู้ใช้และวิเคราะข้อมูลได้\n\n\n\n\n                                 ",
+    "title": "AI  เชื่อมกับ Line OA เป็นแชทบอท ",
+    "is_owner": false,
+    "source": "jobboard_app_jobboard_home_floating-button",
+    "files": [],
+    "kind": "standard",
+    "budget": "5000",
+    "is_anonymous": true,
+    "inserted_at": "2027-01-02T05:12:09.435397Z",
+    "updated_at": "2027-01-02T05:12:10.646209Z",
+    "brief_url": null,
+    "processed_user_agent": {
+      "isMobile": true,
+      "source": "iOS27.2.1;iPad;11.20.0-6005996"
+    },
+    "user_id": "5435c735-2e09-42a8-bd25-2cf29241c2d3",
+    "is_fastwork_pick": false,
+    "company_display_name": null,
+    "company_image_url": null,
+    "expired_at": "2027-02-01T05:12:09.110992Z",
+    "already_offered": false,
+    "business_type": "notspecified",
+    "deadline_at": null,
+    "freelance_offers_count": 17,
+    "is_official": false,
+    "require_english_speaker": false,
+    "usage_type": "business",
+    "user_profile": {
+      "id": null,
+      "username": null,
+      "display_name": "***** (บัญชีไม่ระบุชื่อ)",
+      "image_url": "https://storage.googleapis.com/fastwork-static/1194f09c-cb5d-47e3-99e0-6f7bb85cdad2.jpg"
+    },
+    "freelance_offers": null,
+    "budget_2": "5000",
+    "matchedCategories": [
+      "พัฒนาแอปพลิเคชัน"
+    ],
+    "matchedAt": "2027-01-02T10:46:00.409Z"
+  },
+  {
     "id": "aaffea8f-6e8a-447c-abc5-9bca21f21934",
     "status": "open",
     "tag": {
